@@ -1,0 +1,19 @@
+# Review routing proposed for the private organization.
+# Confirm that the core team exists and has write access before relying on this file.
+# Replace role comments with real GitHub handles after the team roster is known.
+* @mct462-bearing-team/core
+/contracts/ @mct462-bearing-team/core
+/.github/ @mct462-bearing-team/core
+/tools/ @mct462-bearing-team/core
+/docs/ @mct462-bearing-team/core
+/data/ @mct462-bearing-team/core
+/fixtures/ @mct462-bearing-team/core
+/ml/ @mct462-bearing-team/core
+/models/ @mct462-bearing-team/core
+/firmware/ @mct462-bearing-team/core
+/iot/ @mct462-bearing-team/core
+/replay/ @mct462-bearing-team/core
+/collector/ @mct462-bearing-team/core
+/evaluator/ @mct462-bearing-team/core
+/dashboard/ @mct462-bearing-team/core
+/alerts/ @mct462-bearing-team/core

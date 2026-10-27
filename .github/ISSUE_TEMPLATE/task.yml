@@ -1,0 +1,41 @@
+name: Work package
+description: Track one A/B/C hand-off with acceptance evidence
+labels: []
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Exact task title
+      placeholder: e.g. Publish ten golden windows, CRCs and 17 feature vectors
+    validations:
+      required: true
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Owner
+      options: [A, B, C, Shared]
+    validations:
+      required: true
+  - type: input
+    id: gate_due
+    attributes:
+      label: Gate and due day
+      placeholder: W1 D2 / G0
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Paths, format and acceptance test
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Inputs, receiver, fallback and estimated hours
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence link and result
