@@ -1,0 +1,22 @@
+* text=auto
+*.py text eol=lf
+*.c text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.toml text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.bin binary
+*.tflite binary
+*.mat binary
+*.pdf binary
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.github/CODEOWNERS text eol=lf
+*.txt text eol=lf

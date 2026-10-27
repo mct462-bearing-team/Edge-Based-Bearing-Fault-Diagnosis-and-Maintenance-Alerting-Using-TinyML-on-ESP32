@@ -1,0 +1,36 @@
+name: Contract change
+description: Request a versioned change requiring A/B/C approval
+labels: []
+body:
+  - type: input
+    id: contract
+    attributes:
+      label: Contract path and old/new version
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Exact old and proposed fields, bytes or formulas
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact on A, B, C and existing evidence
+    validations:
+      required: true
+  - type: textarea
+    id: migration
+    attributes:
+      label: Migration and compatibility test
+    validations:
+      required: true
+  - type: checkboxes
+    id: approvals
+    attributes:
+      label: Approval record (check only after explicit review)
+      options:
+        - label: A approved
+        - label: B approved
+        - label: C approved

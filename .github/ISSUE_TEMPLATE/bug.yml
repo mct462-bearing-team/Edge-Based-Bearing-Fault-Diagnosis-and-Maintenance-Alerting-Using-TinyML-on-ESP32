@@ -1,0 +1,29 @@
+name: Bug or blocked gate
+description: Report a reproducible failure without private data
+labels: []
+body:
+  - type: input
+    id: gate
+    attributes:
+      label: Affected gate and severity
+      placeholder: G1 / blocks ten-window loop
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps and expected/actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Windows, Python, ESP-IDF, Mosquitto and model/firmware hashes
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs and evidence paths (no labels, filenames or secrets)
+  - type: textarea
+    id: fallback
+    attributes:
+      label: Safe fallback and owner

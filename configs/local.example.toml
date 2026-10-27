@@ -1,0 +1,9 @@
+# Copy to configs/local.toml, which is ignored. Never commit local paths or credentials.
+[source]
+source_dir = ""  # Read-only course material folder; set on your own PC
+
+[mqtt]
+host = "127.0.0.1"
+port = 1883
+username = ""  # Put real credentials only in the ignored local file
+password = ""

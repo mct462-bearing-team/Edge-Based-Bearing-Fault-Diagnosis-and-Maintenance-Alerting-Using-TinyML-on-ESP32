@@ -218,3 +218,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MCT462 local data, evidence and credentials
+/data/raw/
+/data/processed/
+/data/private_runs/
+/data/recordings.csv
+/runs/
+/firmware/build/
+/configs/local.toml
+/configs/mosquitto.local.conf
+/configs/mqtt.passwd
+/.venv-c/
+.env
+.env.*
+!.env.example
+**/secrets/
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+*.mat
+# Course brief only after explicit sharing permission
+/docs/course/*.pdf
