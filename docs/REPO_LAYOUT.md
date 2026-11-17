@@ -9,10 +9,10 @@
 | `ml/`, `models/` | A | Training/export code and measured model manifests |
 | `firmware/` | B | ESP-IDF code and device tests; build output ignored |
 | `iot/`, `replay/`, `collector/`, `evaluator/`, `dashboard/`, `alerts/` | C | Broker client, PC replay/evaluation, collector, UI and alert logic |
-| `tools/`, `tests/` | Shared | Audit/reproduction and tests; bootstrap check is currently the only tool |
+| `tools/`, `tests/` | Shared | Bootstrap and Member A environment checks plus synthetic feature, CRC and manifest tests |
 | `docs/handoffs/` | Shared | Five planning PDFs and SHA256 manifest |
 | `docs/decisions/`, `docs/evidence/`, `docs/report/` | Shared | G0/G6 decisions, sanitized gate evidence and report |
 | `configs/local.example.toml` | Shared | Safe example; copy to ignored `configs/local.toml` |
 | `runs/` | C | Ignored raw run traces, private SQLite stores and final attempts |
 
-Create a role directory when its first implementation PR lands. No directory or hand-off PDF implies that a model, parser, dashboard or test is already implemented.
+Create a role directory when its first implementation PR lands. Member A's fixtures and feature code remain provisional until G0 approval; no directory or hand-off PDF implies that a model, device parser or dashboard is already implemented.

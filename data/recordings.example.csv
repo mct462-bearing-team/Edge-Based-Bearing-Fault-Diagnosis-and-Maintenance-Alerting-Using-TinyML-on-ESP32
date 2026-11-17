@@ -1,1 +1,1 @@
-recording_id,source_sha256,channel_key,original_sample_rate_hz,target_sample_rate_hz,hp,class_index,split,notes
+recording_id,file_name,source_url,source_evidence,source_sha256,channel_key,original_sample_rate_hz,target_sample_rate_hz,hp,class_index,fault_diameter,fault_location,split,sample_count,notes

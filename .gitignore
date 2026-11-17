@@ -242,3 +242,5 @@ __marimo__/
 *.mat
 # Course brief only after explicit sharing permission
 /docs/course/*.pdf
+/MCT462_Project_Description.pdf
+/Hand_offs/
