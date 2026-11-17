@@ -58,7 +58,7 @@ def inspect_nonfinal(rows, raw_root):
             raise ValueError(f"missing or unsafe file: {row['recording_id']}")
         if hashlib.sha256(path.read_bytes()).hexdigest() != row["source_sha256"].lower():
             raise ValueError(f"hash mismatch: {row['recording_id']}")
-        obj = loadmat(path, squeeze_me=True)
+        obj = loadmat(path, squeeze_me=True, variable_names=[row["channel_key"]])
         keys = [k for k in obj if k.endswith("_DE_time")]
         if row["channel_key"] not in keys:
             raise ValueError(f"DE key mismatch: {row['recording_id']}")

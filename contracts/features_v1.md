@@ -14,10 +14,10 @@ Input: exactly 2,048 finite drive-end acceleration samples, float32 little-endia
 | 8 | crest factor | peak / `max(RMS,1e-12)` |
 | 9 | shape factor | RMS / `max(mean(abs(x)),1e-12)` |
 | 10 | impulse factor | peak / `max(mean(abs(x)),1e-12)` |
-| 11 | spectral centroid | `sum(f*P)/sum(P)`; zero if total power is zero |
-| 12 | spectral spread | `sqrt(sum((f-centroid)^2*P)/sum(P))`; zero if total power is zero |
+| 11 | spectral centroid | `sum(f*P)/sum(P)`; zero if total power is at most `1e-12` |
+| 12 | spectral spread | `sqrt(sum((f-centroid)^2*P)/sum(P))`; zero if total power is at most `1e-12` |
 | 13 | spectral entropy | `-sum(p*log(p))/log(1024)`, with `0*log(0)=0` |
-| 14 | dominant frequency | frequency of greatest power; first bin wins a tie; zero if total power is zero |
+| 14 | dominant frequency | frequency of greatest power; first bin wins a tie; zero if total power is at most `1e-12` |
 | 15 | low-band power | `sum(P)` for `0 < f < 1000 Hz` |
 | 16 | mid-band power | `sum(P)` for `1000 <= f < 3000 Hz` |
 | 17 | high-band power | `sum(P)` for `3000 <= f <= 6000 Hz` |
