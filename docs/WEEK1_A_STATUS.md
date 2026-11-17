@@ -1,0 +1,19 @@
+# Member A — week 1 hand-off status
+
+## Available now
+
+- `ml/feature_reference.py`: provisional ordered 17-feature Python reference for finite 2,048-sample float32 windows at 12 kHz. It uses the proposed symmetric Hann window and unnormalized real FFT with DC excluded.
+- `ml/generate_golden.py` and `fixtures/golden/`: ten deterministic synthetic raw windows with expected feature arrays, raw-payload SHA-256 and payload-only CRC-32 values. The fixture ID contains no class or recording identity.
+- `ml/inventory_mat.py`: validates a private source-backed manifest, HP split and duplicate source hashes. Optional MAT inspection reads only training and validation samples; it deliberately skips final-test sample arrays.
+- `data/recordings.example.csv`: header-only template. Real filenames, labels, source hashes and paths belong in ignored `data/recordings.csv`.
+- `tests/test_week1_a.py`: repeatability, 17-feature shape and finite zero behavior, CRC vector and corruption, manifest split and duplicate checks.
+
+## Still required to complete G0/G1
+
+1. Obtain the course's Additional Technical Requirements I and IV and source-backed CWRU recordings. No `.mat` files were present in the supplied folder at this inspection, so no actual dataset inventory, class/load coverage or sampling rate has been verified.
+2. A, B and C approve and version the packet layout, exact CRC coverage, feature formulas/tolerances, class mapping and run schemas in a `contract/*` PR. The fixture payload CRC is not a packet CRC.
+3. B confirms that all ten windows parse and that the 17 computed values meet agreed tolerances on the real ESP32. C replays the ten windows with neutral runtime IDs and matches the responses. Until then G1 remains open.
+
+## Run locally
+
+From the repository root: `python -m ml.generate_golden`, `python -m pytest -q tests`, then `python tools/check_bootstrap.py`. For real data, copy the CSV header to ignored `data/recordings.csv`, add source-backed rows, and run `python -m ml.inventory_mat --manifest data/recordings.csv --require-coverage`. After 0/1/2 HP files are available, add `--inspect-nonfinal data/raw`. Do not open 3 HP sample arrays before G6 freeze.
