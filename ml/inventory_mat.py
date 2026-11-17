@@ -60,9 +60,9 @@ def inspect_nonfinal(rows, raw_root):
             raise ValueError(f"hash mismatch: {row['recording_id']}")
         obj = loadmat(path, squeeze_me=True)
         keys = [k for k in obj if k.endswith("_DE_time")]
-        if keys != [row["channel_key"]]:
+        if row["channel_key"] not in keys:
             raise ValueError(f"DE key mismatch: {row['recording_id']}")
-        values = np.asarray(obj[keys[0]], dtype=np.float64).reshape(-1)
+        values = np.asarray(obj[row["channel_key"]], dtype=np.float64).reshape(-1)
         if values.size < 2048 or not np.isfinite(values).all():
             raise ValueError(f"invalid samples: {row['recording_id']}")
         if row["sample_count"] and int(row["sample_count"]) != values.size:

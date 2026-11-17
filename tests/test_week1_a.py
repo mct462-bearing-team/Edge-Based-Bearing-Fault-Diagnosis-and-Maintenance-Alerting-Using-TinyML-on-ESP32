@@ -69,7 +69,7 @@ class WeekOneTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             mat = root / "train.mat"
-            savemat(mat, {"X_DE_time": np.zeros((N, 1))})
+            savemat(mat, {"X_DE_time": np.zeros((N, 1)), "OTHER_DE_time": np.ones((N, 1))})
             train = dict.fromkeys(FIELDS, "")
             train.update(recording_id="train", file_name=mat.name,
                          source_sha256=hashlib.sha256(mat.read_bytes()).hexdigest(),

@@ -1,5 +1,7 @@
 # CWRU candidate selection — not a locked dataset manifest
 
+Local download update, 17 November 2026: the sixteen candidate recordings are now in ignored `data/raw/`; private source URLs, hashes, selected DE variables, sample counts and splits are in ignored `data/recordings.csv`. The four-by-four coverage and nonfinal sample inspection pass. The normal rate is recorded as 12 kHz on the user's confirmation; the official baseline page does not independently specify it. One baseline MAT file contains an additional earlier recording's DE variable: select only the manifest's explicit channel to avoid including that recording twice. Final files were inspected for variable metadata only. No final-test sample arrays were analyzed. This updates the acquisition status below; G0 approval remains open.
+
 The course brief requires CWRU drive-end recordings, a recording-level 0/1 HP train, 2 HP validation, 3 HP final split, and verification of each recording's sampling rate. Its referenced Additional Technical Requirements I were not in the supplied folder, so no subset is final.
 
 The numeric `class_index` mapping in the private CSV must be agreed at G0 before training; the validator only checks that it lies from 0 through 3.

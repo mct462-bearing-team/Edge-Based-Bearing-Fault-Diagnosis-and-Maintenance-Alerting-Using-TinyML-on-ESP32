@@ -11,7 +11,7 @@
 
 ## Still required to complete G0/G1
 
-1. Obtain the course's Additional Technical Requirements I and IV and source-backed CWRU recordings. No `.mat` files were present in the supplied folder at this inspection, so no actual dataset inventory, class/load coverage or sampling rate has been verified.
+1. Obtain the course's Additional Technical Requirements I and IV. On 17 November 2026, sixteen official CWRU recordings were downloaded locally (8 train, 4 validation, 4 final; 70,056,712 bytes). The ignored manifest passes class/load coverage, split and hash checks. Training/validation DE samples are finite; final samples remain unopened. The healthy sampling rate is user-confirmed at 12 kHz, not independently stated on the baseline source page. Selection and mapping await G0 sign-off.
 2. A, B and C approve and version the packet layout, exact CRC coverage, feature formulas/tolerances, class mapping and run schemas in a `contract/*` PR. The fixture payload CRC is not a packet CRC.
 3. B confirms that all ten windows parse and that the 17 computed values meet agreed tolerances on the real ESP32. C replays the ten windows with neutral runtime IDs and matches the responses. Until then G1 remains open.
 
