@@ -14,4 +14,4 @@ Run from the repository root:
 
 Synthetic fixture SHA-256 for `fixtures/golden/windows.bin`: `5f8054ed22f663c4a03e4878d7947c508ac5028ad2ac90d6601c404710e7a93a`. This hash is for the 10 raw float32 windows, not a CWRU dataset or an ESP32 packet. The JSON contains per-window SHA-256 and payload CRC values.
 
-Environment verification in progress: Python 3.11.9, NumPy 1.26.4, SciPy 1.11.4 and pytest 8.3.5 were installed in `.venv`; `pip check` and four tests passed. TensorFlow/TFMOT installation and the synthetic model round trip are pending completion. No real data or hardware gate has been tested.
+Verified on 17 November 2026: Python 3.11.9, NumPy 1.26.4, SciPy 1.11.4, pytest 8.3.5, TensorFlow 2.14.1 and TensorFlow Model Optimization 0.8.0 in `.venv`. `pip check` found no broken requirements. Four tests passed. The synthetic 17-input/4-output model trained, underwent one pruning step, converted to TFLite and ran through the PC interpreter; output file size was 2,288 bytes. The full transitive environment is recorded in `docs/environment-a-lock.txt`. No real data or hardware gate has been tested.

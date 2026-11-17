@@ -7,6 +7,7 @@
 - `ml/inventory_mat.py`: validates a private source-backed manifest, HP split and duplicate source hashes. Optional MAT inspection reads only training and validation samples; it deliberately skips final-test sample arrays.
 - `data/recordings.example.csv`: header-only template. Real filenames, labels, source hashes and paths belong in ignored `data/recordings.csv`.
 - `tests/test_week1_a.py`: repeatability, 17-feature shape and finite zero behavior, CRC vector and corruption, manifest split and duplicate checks.
+- `.venv` environment: Python 3.11.9 with verified NumPy/SciPy/pytest and TensorFlow/TFMOT/TFLite synthetic train-prune-convert-infer smoke test. Direct pins and transitive lock file are committed; the environment itself is ignored.
 
 ## Still required to complete G0/G1
 
