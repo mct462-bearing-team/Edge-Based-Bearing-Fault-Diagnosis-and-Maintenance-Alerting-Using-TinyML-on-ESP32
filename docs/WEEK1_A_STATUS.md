@@ -1,5 +1,11 @@
 # Member A — week 1 hand-off status
 
+## Progress 1 update on 20 November 2026
+
+Progress 1 D2 confirms that one consistent fault size per class and a constant outer-race position are sufficient. The current sixteen-file subset meets those selection rules. The report builder now produces the team sheet, D3 rate audit, D4 signal plots, D5 counts, D6 diagram/feature rationales, local complete manifest, and sanitized shared outputs in `deliverables/milestone1/`. The physical board check source is ready; the actual readings and screenshot require a connected board.
+
+The D3 audit uses three disjoint blocks and an RPM-anchored eight-harmonic check. Twelve faulty recordings support 12 kHz under the stated assumptions. All four healthy recordings pass both 12/48 kHz hypotheses; two also lack their own RPM scalar. Their rate confirmation remains blank. The report records these limits rather than declaring a false complete D3. No classifier sees final-test data; the all-recording signal diagnostic is limited to the sampling evidence explicitly requested for Progress 1.
+
 ## Available now
 
 - `ml/feature_reference.py`: provisional ordered 17-feature Python reference for finite 2,048-sample float32 windows at 12 kHz. It uses the proposed symmetric Hann window and unnormalized real FFT with DC excluded.

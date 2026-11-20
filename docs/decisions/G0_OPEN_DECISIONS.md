@@ -1,6 +1,6 @@
 # G0 open decisions — A/B/C sign by W1 D2
 
-**Status: open.** The four-page course brief refers to Additional Technical Requirements I and IV, but they were absent from the inspected source folder. Record their arrival and compare them with the student team's proposal before calling any contract final.
+**Status: open.** Progress 1 has now supplied the recording-selection and sampling-evidence rules (D2-D3). The selected 0.007-inch, outer-race-at-6-o'clock subset meets the stated selection minimum. The rules for runtime error handling referenced as Additional Technical Requirements IV have not been independently supplied. Sampling diagnostics distinguish signal-supported rates from four healthy-recording ambiguities; neither user-supplied rates nor website headings replace D3 evidence.
 
 | Decision | Proposed starting point | Required sign-off evidence |
 | --- | --- | --- |

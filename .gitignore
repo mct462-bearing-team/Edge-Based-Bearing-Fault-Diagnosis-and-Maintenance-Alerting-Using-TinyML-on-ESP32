@@ -243,5 +243,6 @@ __marimo__/
 # Course brief only after explicit sharing permission
 /docs/course/*.pdf
 /MCT462_Project_Description.pdf
+/Progress 1.pdf
 /Hand_offs/
 /output/milestone1/

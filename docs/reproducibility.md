@@ -1,5 +1,7 @@
 # Member A local environment and week-one reproduction
 
+For Progress 1, install `requirements-milestone1.txt` in the project virtual environment, then run `python tools/build_milestone1.py` and `python tools/verify_milestone1.py`. The private CWRU files and `data/recordings.csv` are required only for this local end-to-end report generation. Synthetic sampling-rate tests under `tests/test_sampling_rate.py` run in CI without private data; they cover 12/48 kHz references, ambiguity, invalid inputs and noise. The D3 diagnostic does not evaluate or tune a classifier on 3 HP data.
+
 The project checkout is location-independent. On the inspected Windows machine, Python 3.11.9 was used. A local ignored `.venv` was created with `python -m venv .venv`. Direct package pins are in `requirements-a-week1.txt`; install with `.venv/Scripts/python.exe -m pip install -r requirements-a-week1.txt`. Do not commit the environment directory or any private source path.
 
 Run from the repository root:

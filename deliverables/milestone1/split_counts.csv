@@ -1,0 +1,13 @@
+class,split,recordings,raw_windows,status
+Healthy,train,2,355,conditional on no resampling
+Healthy,validation,1,236,conditional on no resampling
+Healthy,final,1,237,conditional on no resampling
+Inner race,train,2,118,conditional on no resampling
+Inner race,validation,1,59,conditional on no resampling
+Inner race,final,1,60,conditional on no resampling
+Outer race,train,2,118,conditional on no resampling
+Outer race,validation,1,59,conditional on no resampling
+Outer race,final,1,59,conditional on no resampling
+Ball,train,2,118,conditional on no resampling
+Ball,validation,1,59,conditional on no resampling
+Ball,final,1,59,conditional on no resampling
