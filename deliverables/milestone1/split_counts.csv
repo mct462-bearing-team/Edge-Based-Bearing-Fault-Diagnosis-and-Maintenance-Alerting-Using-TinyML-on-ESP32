@@ -1,13 +1,13 @@
-class,split,recordings,raw_windows,status
-Healthy,train,2,355,conditional on no resampling
-Healthy,validation,1,236,conditional on no resampling
-Healthy,final,1,237,conditional on no resampling
-Inner race,train,2,118,conditional on no resampling
-Inner race,validation,1,59,conditional on no resampling
-Inner race,final,1,60,conditional on no resampling
-Outer race,train,2,118,conditional on no resampling
-Outer race,validation,1,59,conditional on no resampling
-Outer race,final,1,59,conditional on no resampling
-Ball,train,2,118,conditional on no resampling
-Ball,validation,1,59,conditional on no resampling
-Ball,final,1,59,conditional on no resampling
+class,split,recordings,raw_windows,known_12k_windows,unresolved_recordings,status
+Healthy,train,2,355,29,1,raw counts exact; 12 kHz counts partial
+Healthy,validation,1,236,59,0,raw counts exact; 12 kHz counts conditional on D3 model
+Healthy,final,1,237,59,0,raw counts exact; 12 kHz counts conditional on D3 model
+Inner race,train,2,118,118,0,raw counts exact; 12 kHz counts conditional on D3 model
+Inner race,validation,1,59,59,0,raw counts exact; 12 kHz counts conditional on D3 model
+Inner race,final,1,60,60,0,raw counts exact; 12 kHz counts conditional on D3 model
+Outer race,train,2,118,118,0,raw counts exact; 12 kHz counts conditional on D3 model
+Outer race,validation,1,59,59,0,raw counts exact; 12 kHz counts conditional on D3 model
+Outer race,final,1,59,59,0,raw counts exact; 12 kHz counts conditional on D3 model
+Ball,train,2,118,118,0,raw counts exact; 12 kHz counts conditional on D3 model
+Ball,validation,1,59,0,1,raw counts exact; 12 kHz counts partial
+Ball,final,1,59,59,0,raw counts exact; 12 kHz counts conditional on D3 model

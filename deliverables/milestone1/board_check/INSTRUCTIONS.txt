@@ -1,0 +1,21 @@
+MCT462 D1 diagnostic - actual hardware run still required
+
+1. Use the team's ESP32-WROOM-32 38-pin board with CH340 USB bridge.
+2. In Arduino IDE, use Espressif's Arduino-ESP32 package and the appropriate
+   classic ESP32 board definition (target esp32). Record the package version.
+3. Open board_check.ino, connect a USB data cable, and select the actual COM port.
+4. Compile and upload. If the programmer requests download mode, follow the
+   board's BOOT/reset procedure; do not assume a port number or flash size.
+5. Open Serial Monitor at 115200 baud and reset the board. Sending any character
+   prints a fresh reading. Keep the program output unchanged.
+6. Capture the real Serial Monitor showing chip model, CPU MHz, flash bytes,
+   free heap bytes and the team identification. Save the screenshot locally in
+   output/milestone1 and add it to D1 of the report. Record the measured values.
+7. Mark this physical board with the team's agreed identifier; keep the same
+   board for later measurements. No official team number has been supplied.
+
+This sketch was prepared from the Espressif Arduino-ESP32 ESP class API:
+https://github.com/espressif/arduino-esp32/blob/master/cores/esp32/Esp.h
+It has not been compiled or executed on the disconnected board. It is a D1
+diagnostic only; it is not the MQTT or inference firmware and makes no claim
+that later integration gates have passed.

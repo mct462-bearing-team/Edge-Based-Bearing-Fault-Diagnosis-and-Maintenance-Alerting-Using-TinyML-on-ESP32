@@ -1,6 +1,6 @@
 # G0 open decisions — A/B/C sign by W1 D2
 
-**Status: open.** Progress 1 has now supplied the recording-selection and sampling-evidence rules (D2-D3). The selected 0.007-inch, outer-race-at-6-o'clock subset meets the stated selection minimum. The rules for runtime error handling referenced as Additional Technical Requirements IV have not been independently supplied. Sampling diagnostics distinguish signal-supported rates from four healthy-recording ambiguities; neither user-supplied rates nor website headings replace D3 evidence.
+**Status: open.** Progress 1 supplied the recording-selection and sampling-evidence rules (D2-D3). The selected 0.007-inch, outer-race-at-6-o'clock subset meets the selection minimum. Runtime error handling referenced as Additional Technical Requirements IV has not been independently supplied. Extended sampling diagnostics support 14 conditional rate choices; R05 and R12 remain unresolved. Neither user-supplied rates nor website headings replace D3 evidence. The current report and submission include these results; no runtime contract is signed by this evidence update.
 
 | Decision | Proposed starting point | Required sign-off evidence |
 | --- | --- | --- |
