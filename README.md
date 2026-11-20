@@ -14,6 +14,12 @@ With the private manifest and raw data in place, install `requirements-milestone
 
 Member A's week-one synthetic fixtures, provisional Python feature reference and private-manifest validator are described in [the A status note](docs/WEEK1_A_STATUS.md). They are PC-side preparation, not a signed G0 contract or a real ESP32 G1 pass.
 
+## Standalone D3 harmonic check
+
+[confirm_fs.py](confirm_fs.py) implements the requested 1x/2x/3x comparison using each selected DE channel's own RPM, equal-duration segments and repeatability checks. Install `requirements-d3.txt`, then run `python confirm_fs.py` from this folder with the existing private manifest and raw recordings. It writes the filled manifest, 300 dpi figure and caption, 119-word report paragraph, full numeric evidence, results summary and exact run instructions to ignored `output/d3/`. Use the paragraph and figure together: this standalone method differs from the earlier eight-harmonic diagnostic in the integrated Progress 1 report.
+
+On the selected 16 recordings, the declared harmonic criteria support nine rates at 12 kHz and one at 48 kHz. One recording supports competing rates, two lack their own RPM, and three fail the dominant-harmonic criteria; those six rates remain empty. These are conditional physical-model results. No sample rate is copied from a filename or web rate table, and no unresolved recording is silently resampled.
+
 ## Start here
 
 1. Open this Git checkout. New team members can clone to a short Windows path (see [Windows quick start](docs/GETTING_STARTED.md)).
