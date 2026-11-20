@@ -1,0 +1,1730 @@
+[
+  {
+    "report_id": "R01",
+    "source_sha256": "16bf48babcf1c7ac224bc1a81cd9eafdb27e42d5cf559761907e067e8eeadf3c",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "ambiguous",
+    "supported_fs_hz": null,
+    "rpm_reference": 1796.0,
+    "block_length_samples": 81312,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              32.013479346263054,
+              24.080304142872674,
+              34.69105545601541,
+              24.916233802833382,
+              22.659589313134102,
+              16.824569803732697,
+              26.757519421096458,
+              22.614595500461494
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              35.09503138239834,
+              23.474457947963785,
+              33.06846382130982,
+              23.4047384279286,
+              21.479983098413854,
+              22.628636049000562,
+              23.716888382999795,
+              22.21807427760851
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              31.235224301630055,
+              24.708741815789153,
+              35.03866973061237,
+              23.093638081596648,
+              25.45903312935144,
+              17.591698206372122,
+              29.476119608476647,
+              23.62125759143497
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              15.401119747496537,
+              21.910246641011174,
+              21.477348495602726,
+              33.934655747875695,
+              32.62548729962824,
+              31.308563010624884,
+              23.09278732595355,
+              22.853223527835972
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              15.535619781329828,
+              16.690320691772524,
+              23.99082915215552,
+              35.65039079675958,
+              32.982949895918814,
+              28.642659203117177,
+              21.527465597746076,
+              22.820576708186103
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              17.088626385814667,
+              16.992757976576275,
+              24.0982257754545,
+              32.7810964632823,
+              20.84397039178144,
+              21.318020618782132,
+              21.113247426839056,
+              23.214619896217997
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R02",
+    "source_sha256": "f80b0ea04fd06b372a0eaec7c056543ea37e4bb4727a5b173d2a5bacd2aa9cab",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1797.0,
+    "block_length_samples": 40421,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              35.5876403836299,
+              48.76944312767251,
+              36.17091217065665,
+              49.1101925577824,
+              39.03306473826609,
+              32.14473551958625,
+              23.929266460278335,
+              26.137757815051273
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              35.773945889055284,
+              49.1423497050332,
+              35.34963731938756,
+              46.5020888524501,
+              36.7361443411568,
+              31.26900133790153,
+              21.921243270572013,
+              26.034363657171934
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              35.62094715410587,
+              48.78940361022827,
+              36.71210055682184,
+              47.839037822850806,
+              35.373951940324616,
+              34.74820392746331,
+              24.69994751681558,
+              24.744129150354883
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              -2.6069651414111745,
+              1.0217301880686045,
+              0.9110369815314001,
+              34.178133286846986,
+              2.2364668316123346,
+              4.716078617615099,
+              0.500780300520394,
+              45.157379272702386
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              4.204439028691392,
+              3.3050851978110254,
+              3.404576776546517,
+              35.51343566054444,
+              4.492293647437286,
+              2.7821972067439136,
+              3.042975070670042,
+              46.73033371948137
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              1.4510909645656667,
+              5.180508584365207,
+              2.4252959193661567,
+              36.549026492136306,
+              -2.5312099272949973,
+              0.32437073010368334,
+              4.809390461862063,
+              45.68827244234505
+            ],
+            "supported_harmonics": 2
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R03",
+    "source_sha256": "35a095307d0971477049b343a1b5981dde465a58fb7f233ad89b035068c1717d",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1796.0,
+    "block_length_samples": 40663,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              38.119934784002005,
+              32.66801066736008,
+              27.08263931432724,
+              36.655657013014434,
+              39.68875786504072,
+              33.356260970472725,
+              25.074565588210586,
+              31.33039890080378
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              39.484745966968816,
+              33.8856139399807,
+              25.65632428993392,
+              38.361370129971235,
+              41.65145721837278,
+              32.930683779680045,
+              24.56416695992055,
+              29.280390149436816
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              38.66371338193771,
+              35.770639275093295,
+              24.839454514265537,
+              37.28918151228234,
+              41.13992824842264,
+              32.54918292282648,
+              26.12051133278454,
+              32.8140947383948
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              -2.757130753035215,
+              2.068234530149779,
+              4.01636662857051,
+              42.63009541529031,
+              6.975917028710925,
+              -13.64626024970544,
+              2.8877345669236023,
+              45.764985050127855
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              2.3024810845587016,
+              -2.968317840461871,
+              5.021499916321361,
+              41.0341175858955,
+              7.025737801621808,
+              -10.990729448379001,
+              1.7213026488180982,
+              32.51882580106187
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              2.001070347787686,
+              -0.5525737033267878,
+              -1.1461605845753402,
+              44.32052404209081,
+              7.860515705860794,
+              -11.486073301207503,
+              5.0210415340915855,
+              39.53287781249742
+            ],
+            "supported_harmonics": 2
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R04",
+    "source_sha256": "b00628f8dd8d1d930af77fa465d1e5cdb385fe259489053f91f3680bda7f640e",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1796.0,
+    "block_length_samples": 40857,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              42.369143706970426,
+              32.87461168067515,
+              40.40914725217023,
+              41.54028200339908,
+              38.54102830620697,
+              31.432000768274676,
+              19.17012101306003,
+              27.487402228410232
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              40.21340211820896,
+              36.80017893489362,
+              39.1426680903645,
+              42.159007057510834,
+              37.8065720804802,
+              31.754256597745343,
+              21.625133353120347,
+              25.08572568303402
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              40.379477240494744,
+              31.169551683789166,
+              37.43761547285465,
+              42.18755811644472,
+              37.516577719394974,
+              29.239891450009125,
+              19.126199084533695,
+              26.0771661657037
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              4.894264071923613,
+              5.584343665978846,
+              5.00379136743986,
+              40.40978713942317,
+              3.5465442813896884,
+              4.605948495906021,
+              6.570970312206307,
+              33.43548929854721
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              1.8708045840908307,
+              7.620263569060707,
+              10.15160697955271,
+              38.723261352608205,
+              3.5796437541145663,
+              5.189000610992776,
+              6.050017091862686,
+              37.90342541249787
+            ],
+            "supported_harmonics": 3
+          },
+          {
+            "harmonic_prominence_db": [
+              4.640029556271986,
+              -0.7671838614046906,
+              -0.8221979146982505,
+              38.543957747435186,
+              5.327867881206936,
+              4.685627694431005,
+              -2.2570299067955863,
+              27.893522913419453
+            ],
+            "supported_harmonics": 2
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R05",
+    "source_sha256": "37e6612c05e65c415dcfa2ab27a3fda648a5863160fa898b884a14743044e045",
+    "rpm_evidence": "Median RPM of same-load recordings; not an own-recording speed measurement",
+    "status": "ambiguous",
+    "supported_fs_hz": null,
+    "rpm_reference": 1772.0,
+    "block_length_samples": 161301,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              28.836118568228276,
+              32.24804139162509,
+              30.148199149088967,
+              20.908921096641656,
+              23.993205902008444,
+              18.929910068001394,
+              24.973758864788806,
+              29.335964727605234
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              28.26519186349985,
+              32.41510617629916,
+              29.811668274873423,
+              26.283758633270224,
+              23.875005664057806,
+              20.571759324589127,
+              30.529150716222645,
+              29.122226531753114
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              28.6448197626232,
+              33.09858074604174,
+              30.507520557506815,
+              22.002407344929654,
+              23.399653171719738,
+              12.04524889203286,
+              25.936585524366684,
+              32.231564418248915
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              15.863420735887912,
+              26.134382362357243,
+              26.4054433136128,
+              30.538737195497756,
+              29.892941117748055,
+              30.287655878828467,
+              19.976716782990785,
+              29.259595809611177
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              15.549572658816423,
+              27.894739111527066,
+              25.783654321424777,
+              30.423846541810768,
+              33.618746213248855,
+              29.270225990232323,
+              26.629344535029528,
+              31.293741748798944
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              16.910197651921564,
+              24.703311332635387,
+              24.409281903996828,
+              29.857547441198253,
+              36.91575723263398,
+              33.87829228895034,
+              24.95890672980831,
+              29.478100732322844
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R06",
+    "source_sha256": "e5cec7cdd138e6cd1deb9ed8634e5aaa9bc1bd7094ddc075bff606580eb6e883",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1772.0,
+    "block_length_samples": 40663,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              36.28421948580086,
+              48.328362257317686,
+              39.04616371175716,
+              33.31339673294529,
+              37.90253360669204,
+              30.090385647349112,
+              23.648719582701794,
+              32.279716780990924
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              36.399730598237944,
+              49.41193815289608,
+              39.50405054352832,
+              33.979056234391464,
+              38.87073309605419,
+              31.299242097767348,
+              23.266747063978702,
+              34.61179836886134
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              36.17679753739628,
+              47.39134388730318,
+              38.79262847833156,
+              32.751149974931536,
+              37.17447917216662,
+              31.441806090454122,
+              25.014975252765833,
+              33.19212192008665
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              5.453837504067786,
+              -0.1586510466153604,
+              2.8077669445393436,
+              33.513945141718,
+              -1.793076311026397,
+              0.1370477102278718,
+              5.552659159851084,
+              47.83587233791075
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              -1.2457830753875383,
+              1.9264637152181727,
+              6.269532757348953,
+              34.68318422040817,
+              4.393542338117703,
+              3.331557337337797,
+              1.103645266994476,
+              48.58556160333998
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              8.480623356959446,
+              -3.8266956136139507,
+              -4.178928310743472,
+              34.36893778381381,
+              0.5255148055371642,
+              0.6929347264187478,
+              4.217488704182189,
+              47.819720021913525
+            ],
+            "supported_harmonics": 2
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R07",
+    "source_sha256": "7883f7b83beadc54b2f301767f9145ce07055707182fb0278fdf0a6bb53ce3cb",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1773.0,
+    "block_length_samples": 40808,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              37.965323442591405,
+              34.46728016984113,
+              30.23743643346232,
+              28.872697838286214,
+              33.56738880388927,
+              37.55057217223729,
+              26.729166884453754,
+              33.275369257820834
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              40.15748551720252,
+              32.80567160317823,
+              33.45275076252414,
+              28.661030498689662,
+              32.99178791241543,
+              34.71585517625144,
+              27.261884565829043,
+              34.880949844696275
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              38.96766092053103,
+              33.915600216763806,
+              31.42302509995973,
+              33.73899415629521,
+              33.88657144882999,
+              36.80965065083415,
+              30.053888321746385,
+              35.85971028038303
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              3.134592756816282,
+              1.4442927462202515,
+              3.94552551623197,
+              33.01559241826003,
+              7.053891870592107,
+              -8.327911770093504,
+              12.455988494470123,
+              37.98963179743832
+            ],
+            "supported_harmonics": 3
+          },
+          {
+            "harmonic_prominence_db": [
+              -0.8311512261378113,
+              3.654394995862856,
+              2.1183469306589373,
+              33.4279304878431,
+              11.65218921014797,
+              0.6457555359773793,
+              6.882708396526515,
+              31.107101720497926
+            ],
+            "supported_harmonics": 3
+          },
+          {
+            "harmonic_prominence_db": [
+              12.605626241170814,
+              4.735991481507554,
+              2.049998265075868,
+              33.18937961850409,
+              15.619758898592242,
+              -1.6331091297914047,
+              4.835077788254354,
+              29.774585976952757
+            ],
+            "supported_harmonics": 4
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 3
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R08",
+    "source_sha256": "bc72d9df7668219e004a0f711232b23ec0aed393eb9bd8f9f5483426f6b51330",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1772.0,
+    "block_length_samples": 40470,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              37.137490063309684,
+              33.685256607554265,
+              34.8026674382767,
+              39.650890572558026,
+              36.46540661931723,
+              28.1867591485444,
+              26.096426307309642,
+              34.45040838410893
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              37.353397786635405,
+              32.20914529760893,
+              36.27561325406484,
+              38.47982157801863,
+              35.99194098413645,
+              29.37178054885821,
+              27.28983459827782,
+              33.021967676541514
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              37.197589561139274,
+              33.8670739336347,
+              36.71051634932556,
+              39.053414375123154,
+              35.372597174537134,
+              28.728789411971846,
+              26.50322771576127,
+              33.32379240512126
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              3.148612783690345,
+              -1.2652104706765974,
+              -2.8317381955078487,
+              35.65441151864853,
+              -0.9949807412499154,
+              7.9785370014219765,
+              8.167846078728747,
+              27.755458776088453
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              -1.2581321354183235,
+              4.849258794653027,
+              4.467100139779195,
+              34.092886842343646,
+              2.7347664261079734,
+              6.501210240916548,
+              5.162607262072436,
+              31.456828410223913
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              11.109269070873008,
+              8.002743690316613,
+              -0.2087601552368716,
+              29.454899487729076,
+              -0.4057511766847256,
+              -1.8922238729774148,
+              8.854540920445364,
+              31.750550609474853
+            ],
+            "supported_harmonics": 3
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R09",
+    "source_sha256": "4b97e6b5361f45efb6951dc3b1aebcdb3b89cb69d0f96d6f5c297dd9f45eee75",
+    "rpm_evidence": "Median RPM of same-load recordings; not an own-recording speed measurement",
+    "status": "ambiguous",
+    "supported_fs_hz": null,
+    "rpm_reference": 1748.0,
+    "block_length_samples": 161687,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              24.20528970081108,
+              27.34671326506156,
+              28.179053938432872,
+              23.046504150837652,
+              18.016411885029058,
+              26.888751648878642,
+              23.731200549675897,
+              29.893517962681795
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              24.137525775272056,
+              28.75170492178098,
+              28.430720771499267,
+              23.368401634642794,
+              17.796564672364944,
+              24.454455339598702,
+              32.72180127250909,
+              30.012881438264746
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              23.98456064778873,
+              27.728619990838364,
+              28.768229015968735,
+              25.105907477226577,
+              17.744231872099707,
+              24.422075889707834,
+              30.469979313129997,
+              29.985345994801346
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              17.933508872336365,
+              17.207563494795675,
+              22.00683259338814,
+              27.014508577161873,
+              39.668277454082606,
+              34.666307605067416,
+              23.06381558558469,
+              25.458178234123903
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              17.7040123318069,
+              26.119085342039725,
+              21.961754399654176,
+              24.85924464293713,
+              35.77204619308824,
+              29.738651229081256,
+              22.93483027502958,
+              28.728177026525668
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              16.615219941727464,
+              25.5691171955897,
+              21.84872450194714,
+              29.187233108197866,
+              28.62974840566452,
+              23.85960438457051,
+              18.06310556145302,
+              26.52113138081953
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R10",
+    "source_sha256": "111ba8996a115684661a13c913bd74d8029a59294492f88aec7b03e175fdd388",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1748.0,
+    "block_length_samples": 40712,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              33.97690786849741,
+              46.82630927398208,
+              36.595145224604416,
+              33.757729194034276,
+              36.57425902054807,
+              27.2508754268409,
+              22.300650657748452,
+              28.25953202889298
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              34.10816229120392,
+              49.18589256219575,
+              37.502303592545154,
+              33.982194939127666,
+              34.61726925912926,
+              30.503050798560576,
+              23.155842751812656,
+              28.662795960511644
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              34.02116004562203,
+              46.780571088820594,
+              36.12888179244009,
+              34.18321399681832,
+              35.57907218778668,
+              28.505593427107044,
+              20.965779634939274,
+              25.212354807666124
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              5.507517463018595,
+              6.902293833227798,
+              2.1374907103532084,
+              33.066825327353484,
+              3.418483408210255,
+              4.666998491202019,
+              8.289864058549337,
+              45.787456139280835
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              5.379918319726709,
+              10.061701106930423,
+              1.6957999737902394,
+              41.652765747382404,
+              1.2749442837258076,
+              6.991848688747274,
+              6.961626919742081,
+              53.34817867419025
+            ],
+            "supported_harmonics": 3
+          },
+          {
+            "harmonic_prominence_db": [
+              2.2677072806402574,
+              0.29098528440366755,
+              3.8951940265668386,
+              32.717797959842144,
+              2.028964321581731,
+              12.17188561076184,
+              4.187936221163039,
+              50.163509255179044
+            ],
+            "supported_harmonics": 3
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R11",
+    "source_sha256": "17a69ed5d2270b42532e678e35bbe2fa04a2cc413cf2bf9e88c7692de8662d18",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1750.0,
+    "block_length_samples": 40470,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              35.4006563618332,
+              35.81127587880243,
+              30.746236615113062,
+              31.16966179216496,
+              34.438880564536106,
+              34.72170034753987,
+              26.191537716047193,
+              31.65221252364855
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              36.282279436700826,
+              31.71643758240521,
+              29.280237133593907,
+              30.76959727516622,
+              34.09017470589167,
+              32.25944772315468,
+              21.438507832315747,
+              31.943220210351985
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              35.121391325995,
+              31.17798303060659,
+              29.42725675044698,
+              30.056578636996036,
+              33.964068844842586,
+              35.02338380793336,
+              27.208009976911303,
+              32.29167956129798
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              -0.28907916938451744,
+              -1.3702901659562015,
+              -4.053948206102247,
+              36.63865044983324,
+              9.931606720509713,
+              1.74036024023446,
+              4.783230993028712,
+              34.92185688948265
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              -0.034741750076993844,
+              2.6389672072150807,
+              5.091184258179213,
+              33.76796361811881,
+              12.910957820991989,
+              -0.3179051502645055,
+              3.3034427543850944,
+              32.95106281311638
+            ],
+            "supported_harmonics": 3
+          },
+          {
+            "harmonic_prominence_db": [
+              4.647895800487934,
+              0.44163694275892446,
+              -1.488713796732645,
+              37.91599142014934,
+              8.634404724711505,
+              4.47559230721803,
+              4.126571505670158,
+              34.484107251880005
+            ],
+            "supported_harmonics": 2
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R12",
+    "source_sha256": "e0b7a584c49af52335ff0904a97d4afcf02d045625c582de63a7c85ce10b489c",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1748.0,
+    "block_length_samples": 40518,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              29.618714532442183,
+              35.59502843432773,
+              35.98807350051501,
+              37.56719509519436,
+              39.29975635806537,
+              25.60593778246033,
+              26.089849450717985,
+              26.42434510831098
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              25.859902624137625,
+              34.6833712294808,
+              35.217894921205634,
+              33.72336413194435,
+              40.248504543458516,
+              27.808814826291925,
+              22.909895855212483,
+              28.01997842726503
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              28.786789588691263,
+              38.30859316211544,
+              34.94389792017132,
+              33.713615555364804,
+              38.500192081333765,
+              31.511955402463396,
+              23.768723635240608,
+              27.181856055894333
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              -0.34330582565540746,
+              4.354146533550026,
+              -2.4940895620237273,
+              28.020652378519358,
+              -7.483045918650757,
+              -2.913785409095184,
+              1.5554898757340463,
+              33.986847580694786
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              2.353058983768346,
+              1.6727702708915915,
+              2.937648739940374,
+              27.459669439202944,
+              -2.1560980298819885,
+              0.8531670823145414,
+              5.3927930002811735,
+              33.91431923307551
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              0.01446888237659098,
+              1.4225704476902457,
+              5.574841031350282,
+              26.740369352401995,
+              2.650583769245319,
+              -0.3470304236630511,
+              2.7361699246971183,
+              38.64503367905138
+            ],
+            "supported_harmonics": 2
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R13",
+    "source_sha256": "88a5990cb541320e91505a1d72139e1993500ffe6e292a451011667f4138ca78",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "ambiguous",
+    "supported_fs_hz": null,
+    "rpm_reference": 1725.0,
+    "block_length_samples": 161881,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              22.622323445202355,
+              28.08927063780714,
+              28.93055385346869,
+              21.656750146751754,
+              17.134557485849943,
+              24.828913741795297,
+              22.506683580898983,
+              27.60794975435378
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              22.102417632755618,
+              27.31094334029696,
+              29.74037846971892,
+              22.56904416741337,
+              19.07809834254114,
+              25.237491691115398,
+              26.24889996304621,
+              28.346904666248307
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              22.925314586941212,
+              28.7762658536083,
+              30.178613059625604,
+              21.459955827978465,
+              19.959978738913083,
+              27.050250078582113,
+              25.0807554028846,
+              25.48220870840764
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              15.06040829559999,
+              21.524033104407152,
+              18.816116041856297,
+              26.181518633740385,
+              29.8489498299509,
+              22.96209341619906,
+              23.944534437689672,
+              27.510002424568086
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              16.57425088229013,
+              21.92416982813818,
+              19.3116607586564,
+              23.557337921847147,
+              36.54326538375993,
+              31.991356145988348,
+              24.391364127503063,
+              25.495174842799226
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              18.195210286743688,
+              22.56593924732734,
+              18.910985031075946,
+              24.57619455576577,
+              34.57838690345027,
+              34.3410645815362,
+              24.38688464406316,
+              27.76241615666291
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R14",
+    "source_sha256": "d415f0e65128bfa0b118c2051c988fb0dc6ce3e4c8aa45fdc5ad1d0967462e7d",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1721.0,
+    "block_length_samples": 40972,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              35.674845090641185,
+              46.5790540376309,
+              35.497692144645306,
+              28.943929812340453,
+              38.5986690710537,
+              32.75873524704325,
+              24.50097348396948,
+              25.85186758810796
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              36.66343069097983,
+              45.074485827933444,
+              34.240842204964565,
+              27.057933288684563,
+              35.934701956820575,
+              30.02300863715437,
+              25.367970628420945,
+              26.12881187150022
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              32.327796126310915,
+              44.77095606537147,
+              30.4338193035554,
+              30.861624875659672,
+              38.28980597598237,
+              29.415557158656135,
+              20.488797253692344,
+              26.520109678275322
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              1.5317658141387605,
+              11.796686235947458,
+              1.129770384534101,
+              33.75369114909094,
+              -0.40863032801690763,
+              -1.5822640978156708,
+              -1.9495856329189576,
+              46.96821190513464
+            ],
+            "supported_harmonics": 3
+          },
+          {
+            "harmonic_prominence_db": [
+              -0.29047487824386825,
+              1.9640123990179947,
+              1.0130278362563885,
+              33.59110311227376,
+              5.815392262925724,
+              -0.054745798649952826,
+              6.197389706235814,
+              42.925685983848155
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              3.2800135004137,
+              -1.0232285220937434,
+              4.697297802724688,
+              35.929495054169706,
+              7.40408515797035,
+              3.106067318271068,
+              9.189973388367479,
+              44.98991148342586
+            ],
+            "supported_harmonics": 2
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R15",
+    "source_sha256": "53f076cb0d905cf46bffaee7736abce8224ffed777deed03c0c863d762a90c71",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1725.0,
+    "block_length_samples": 40857,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              36.000943330863855,
+              29.9977178967892,
+              29.55324273780868,
+              27.35851170708857,
+              36.585013206726,
+              34.885881894777384,
+              28.26330752729302,
+              29.24578453406475
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              37.13702322928305,
+              32.16472593176314,
+              29.134198858865137,
+              27.833608706420563,
+              36.65700994552556,
+              35.096958950237386,
+              28.521600383032663,
+              29.85002912923481
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              36.50699956731018,
+              31.750154727505976,
+              27.78633259367404,
+              27.591560452548617,
+              35.66025366535123,
+              34.23257175390439,
+              27.771368443214296,
+              32.84566516379381
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              -9.420372792692419,
+              -2.3529295576435123,
+              -1.6760733117436248,
+              41.18821230417241,
+              1.6070172767906081,
+              -6.3410264242276515,
+              14.627948188954774,
+              24.96564481199499
+            ],
+            "supported_harmonics": 3
+          },
+          {
+            "harmonic_prominence_db": [
+              0.8074622694518591,
+              -1.7444005035563581,
+              -3.3335377367475347,
+              43.029369289517376,
+              4.104150476132534,
+              -2.1147121515289022,
+              5.941709110573328,
+              27.94116559770757
+            ],
+            "supported_harmonics": 2
+          },
+          {
+            "harmonic_prominence_db": [
+              -5.6561965014732625,
+              -5.514807203760595,
+              -0.6648848382052417,
+              41.85322941739426,
+              1.4205924265428227,
+              -5.794078257222784,
+              9.7812505367603,
+              24.980363963758215
+            ],
+            "supported_harmonics": 2
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 2
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  },
+  {
+    "report_id": "R16",
+    "source_sha256": "52f686e984ba8e9b04a047a57416271cdb322cee57ee105dce58926a24b966cb",
+    "rpm_evidence": "RPM scalar in this MAT recording",
+    "status": "signal_supported",
+    "supported_fs_hz": 12000,
+    "rpm_reference": 1722.0,
+    "block_length_samples": 40518,
+    "candidate_rates_hz": [
+      12000,
+      48000
+    ],
+    "candidates": [
+      {
+        "candidate_fs_hz": 12000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              18.79355387975082,
+              31.962613268813573,
+              27.098612516513437,
+              32.6812863881353,
+              37.229666935460074,
+              29.011504344061695,
+              25.384211826270253,
+              25.43514843959038
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              16.222214260600957,
+              32.98041168766495,
+              29.61201653577309,
+              30.58110273423654,
+              39.02600625095606,
+              29.042066399405996,
+              25.994393946530337,
+              32.241728207255214
+            ],
+            "supported_harmonics": 8
+          },
+          {
+            "harmonic_prominence_db": [
+              18.186293564975532,
+              34.344413258177426,
+              29.59097273292779,
+              31.764405220523773,
+              39.26047735064562,
+              28.794898118786413,
+              24.197407441517257,
+              28.0807205843842
+            ],
+            "supported_harmonics": 8
+          }
+        ],
+        "supported": true,
+        "min_supported_harmonics": 8
+      },
+      {
+        "candidate_fs_hz": 48000,
+        "blocks": [
+          {
+            "harmonic_prominence_db": [
+              0.9046777868119465,
+              3.34249160412905,
+              2.677787241707492,
+              17.089051481469795,
+              1.8997016366335662,
+              1.6855999241548967,
+              0.2646327700576631,
+              0.3905485683984638
+            ],
+            "supported_harmonics": 1
+          },
+          {
+            "harmonic_prominence_db": [
+              4.6569174818894075,
+              8.034972514889295,
+              -3.041611618368616,
+              11.704295937722726,
+              -4.721497126577826,
+              0.36922750086505357,
+              -1.418069741506009,
+              1.1227086959876926
+            ],
+            "supported_harmonics": 1
+          },
+          {
+            "harmonic_prominence_db": [
+              6.777063520148813,
+              5.199162453667279,
+              8.308716651940069,
+              17.327468683938555,
+              1.184657620750282,
+              4.774555388895646,
+              -0.9679148739709895,
+              0.8828789349966459
+            ],
+            "supported_harmonics": 1
+          }
+        ],
+        "supported": false,
+        "min_supported_harmonics": 1
+      }
+    ],
+    "assumptions": "Shaft-synchronous harmonic family; correct RPM; candidates limited to 12/48 kHz. Not a direct timebase measurement."
+  }
+]

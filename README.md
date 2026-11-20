@@ -2,7 +2,15 @@
 
 Ain Shams University, Mechatronics Engineering, Fall 2026. This private repository is the working space for the four-week project. The system will replay raw CWRU drive-end windows from a PC through local Mosquitto to one ESP32, which computes 17 features and runs TinyML inference. A PC evaluator keeps the answer key private.
 
-**Current status:** repository bootstrap, hand-off plans and Member A's provisional PC-side week-one preparation. No CWRU data, trained model, firmware, device benchmark, or final-test result is present. The course brief's referenced “Additional Technical Requirements I and IV” were unavailable at inspection; G0 must resolve them before the protocol becomes final.
+**Current status:** Member A's feature reference, synthetic fixtures, data inventory and Progress 1 reporting pipeline are implemented. Sixteen CWRU files are available locally and excluded from Git. No trained diagnosis model or device benchmark is claimed. Progress 1 supplies the recording-selection rules; shared runtime contracts still require G0 agreement.
+
+## Progress 1 deliverables
+
+The technical report, signal figures, split counts, sanitized per-recording manifest and sampling evidence are in [deliverables/milestone1](deliverables/milestone1/). The [report](deliverables/milestone1/MCT462_Progress1_Report.pdf) contains the supplied team names/IDs and a physical ESP32 measurement section. The board diagnostic and run instructions are in [firmware/board_check](firmware/board_check/).
+
+Sampling diagnostics support a nominal 12 kHz candidate for twelve faulty recordings under an RPM/shaft-harmonic model. Four healthy recordings remain ambiguous between 12 and 48 kHz; their `confirmed_fs_hz` is blank. This is a reproducible analysis result, not an accepted substitute for missing timing information. D4 physical axes and D5 post-resampling counts cannot be finalized for those recordings by assuming a rate. Hardware readings and the real screenshot require the connected board.
+
+With the private manifest and raw data in place, install `requirements-milestone1.txt`, run `python tools/build_milestone1.py`, then `python tools/verify_milestone1.py`. Final-data waveform access is limited to the requested D3 sampling diagnostic; no final classifier evaluation or tuning is performed. Complete private manifests, raw data and original course PDFs remain local; only sanitized deliverables are published.
 
 Member A's week-one synthetic fixtures, provisional Python feature reference and private-manifest validator are described in [the A status note](docs/WEEK1_A_STATUS.md). They are PC-side preparation, not a signed G0 contract or a real ESP32 G1 pass.
 
