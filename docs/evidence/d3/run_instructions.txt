@@ -1,0 +1,24 @@
+Run from the folder containing confirm_fs.py.
+Verified environment: Python 3.11.9, numpy 1.26.4, scipy 1.11.4, pandas 2.1.4, matplotlib 3.9.4.
+Folder layout: confirm_fs.py, requirements-d3.txt, data/recordings.csv and data/raw/{train,validation,final}/*.mat.
+
+Windows PowerShell:
+  py -3.11 -m venv .venv
+  .\.venv\Scripts\python.exe -m pip install -r requirements-d3.txt
+  .\.venv\Scripts\python.exe confirm_fs.py --manifest data/recordings.csv --data-dir data/raw --out output/d3 --duration 10 --candidates 12000 48000 --rpm-range 1720 1800 --margin 2
+Linux/macOS: use python3.11 to create .venv and .venv/bin/python in the last two commands.
+
+Method and declared thresholds:
+- Recompute v1 baseline using equal 2-second segments and its original three-harmonic criteria; preserve previously accepted rates unless contradicted. No per-file rate table is embedded.
+- Extended equal-duration segments start at first/middle/last positions. Duration is capped by N/max(candidate Fs), to a common integer-sample grid. Segments can overlap and are repeatability checks, not independent replications.
+- Full-record FFTs use all N samples under each hypothesis. Their durations differ; their unpadded tolerances are Fs/N. These full-record diagnostics are separate from the equal-duration comparison. Hann window and mean removal apply to both.
+- Dominant 1x..5x peaks are searched within +/-5 Hz. Prominence is amplitude/local median within +/-5 Hz, excluding the +/-2/T main lobe. The geometric mean combines five amplitude ratios. A relative winner needs error advantage >=2 AND prominence advantage >=2 AND own-RPM 1x agreement within Fs/N. The error-sum separation must also exceed the larger summed Fs/N resolution budget, so ratios of interpolation-roundoff errors cannot create a winner. Thresholds are not relaxed for near misses.
+- Missing fundamental: integrate amplitude-squared around fr/4, fr and 4fr with half-width max(1/T,0.25 Hz). A quarter line needs >=10 dB prominence and >=1% of shaft-band energy. The first-line model excludes 3/T Hz around DC and 2/T around the shaft; lower lines need >=10 dB prominence and >=10% of shaft-peak amplitude. Absence of lower lines can support a hypothesis but assumes those lines are not true sub-shaft vibration. Cage/structural components can violate that assumption.
+- Missing RPM: the input task supplies the 1720-1800 RPM physical range. It also contains the own-recording RPM scalars in the selected files (no web speed/rate table is read). Candidate peaks must be local maxima inside that range, all three segments >=10 dB and drift <=max(0.1 Hz,1/T). A unique stable candidate is conditional on this motor-speed prior; if both qualify, leave Fs empty. No peer RPM is substituted.
+- Welch nperseg=min(65536,N), Hann window, 50% overlap, constant detrending. f99.9 contains 99.9% of Welch energy. Its cycles/sample value is invariant under Fs changes. Energy above 6 kHz under a 48 kHz hypothesis does not independently prove 48 kHz.
+- The 8-12 second flag is a stated approximately-10-second heuristic only. It cannot decide an ambiguous Fs. A selected rate can have a recording duration outside this range.
+- Cross-recording checks run AFTER decisions. Healthy peers supply a broad measured-speed range across loads, expanded by 30 RPM. Fault peers use same-load measured 1x speeds and median +/-30 RPM. They never determine another recording's speed or rate.
+
+Outputs: manifest_with_fs.csv; candidate_details.json (every measured peak/error/prominence); remaining_six_comparison.csv; fs_evidence.png at 300 dpi; figure_caption.txt; 100-130-word report_paragraph.txt; results_summary.txt.
+Original manifest/rate metadata columns are retained for provenance and never used to choose Fs. Raw recordings and the input manifest are unchanged. Unresolved duration_s/rolloff_hz remain empty; BOTH candidate values are still reported in fs_evidence/JSON. No unresolved recording is resampled. No classifier training, tuning or final diagnosis evaluation is performed.
+The local D3 package includes private metadata and omits raw MAT files. Share it only with the project team. The milestone report and submission use the same current analysis, including explicit unresolved D3 and physical D1 evidence; rebuild them with python tools/build_milestone1.py from the repository checkout.

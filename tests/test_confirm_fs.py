@@ -4,7 +4,7 @@ import pandas as pd
 import pytest
 from scipy.io import savemat
 
-from confirm_fs import compare, discover, main, safe_path
+from confirm_fs import compare, discover, main, safe_path, extended_candidates, choose_extended
 
 
 def signal(fs, harmonics=3, weak_first=False):
@@ -88,10 +88,10 @@ def test_end_to_end_keeps_missing_rows_and_does_not_modify_input(tmp_path):
     assert len(frame) == 4
     assert frame['fs_status'].tolist() == ['confirmed_by_harmonic_model',
                                           'confirmed_by_harmonic_model',
-                                          'missing_rpm', 'invalid_file']
+                                          'missing_rpm_unresolved', 'invalid_file']
     assert frame['confirmed_fs_hz'].tolist() == ['48000', '12000', '', '']
     assert frame['fs_evidence'].str.len().min() > 10
-    assert frame['comparison_duration_s'].tolist() == [4, 4, 4, 4]
+    assert frame['comparison_duration_s'].tolist() == ['4.096', '4.096', '4.096', '']
     assert manifest.read_bytes() == before
     assert (out/'fs_evidence.png').stat().st_size > 10000
     assert 100 <= len((out/'report_paragraph.txt').read_text().split()) <= 130

@@ -1,4 +1,5 @@
 -r requirements-a-week1.txt
+-r requirements-d3.txt
 matplotlib==3.9.4
 reportlab==4.2.5
 pymupdf==1.24.14

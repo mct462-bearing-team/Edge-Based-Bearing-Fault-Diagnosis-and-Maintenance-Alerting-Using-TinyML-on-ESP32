@@ -8,17 +8,19 @@ Ain Shams University, Mechatronics Engineering, Fall 2026. This private reposito
 
 The technical report, signal figures, split counts, sanitized per-recording manifest and sampling evidence are in [deliverables/milestone1](deliverables/milestone1/). The [report](deliverables/milestone1/MCT462_Progress1_Report.pdf) contains the supplied team names/IDs and a physical ESP32 measurement section. The board diagnostic and run instructions are in [firmware/board_check](firmware/board_check/).
 
-Sampling diagnostics support a nominal 12 kHz candidate for twelve faulty recordings under an RPM/shaft-harmonic model. Four healthy recordings remain ambiguous between 12 and 48 kHz; their `confirmed_fs_hz` is blank. This is a reproducible analysis result, not an accepted substitute for missing timing information. D4 physical axes and D5 post-resampling counts cannot be finalized for those recordings by assuming a rate. Hardware readings and the real screenshot require the connected board.
+The report uses the extended D3 diagnostic: fourteen recordings have conditional physical-model support (eleven at 12 kHz, three at 48 kHz); R05 and R12 remain unresolved. D4 uses the per-recording supported rates for native windows. D5 distinguishes exact source-window counts from known/partial 12 kHz preparation counts. Hardware readings and the real screenshot still require the connected board. The matching submission ZIP is available in both `deliverables/milestone1/` and local `output/milestone1/`.
 
 With the private manifest and raw data in place, install `requirements-milestone1.txt`, run `python tools/build_milestone1.py`, then `python tools/verify_milestone1.py`. Final-data waveform access is limited to the requested D3 sampling diagnostic; no final classifier evaluation or tuning is performed. Complete private manifests, raw data and original course PDFs remain local; only sanitized deliverables are published.
 
 Member A's week-one synthetic fixtures, provisional Python feature reference and private-manifest validator are described in [the A status note](docs/WEEK1_A_STATUS.md). They are PC-side preparation, not a signed G0 contract or a real ESP32 G1 pass.
 
-## Standalone D3 harmonic check
+## Extended D3 sampling diagnostic
 
-[confirm_fs.py](confirm_fs.py) implements the requested 1x/2x/3x comparison using each selected DE channel's own RPM, equal-duration segments and repeatability checks. Install `requirements-d3.txt`, then run `python confirm_fs.py` from this folder with the existing private manifest and raw recordings. It writes the filled manifest, 300 dpi figure and caption, 119-word report paragraph, full numeric evidence, results summary and exact run instructions to ignored `output/d3/`. Use the paragraph and figure together: this standalone method differs from the earlier eight-harmonic diagnostic in the integrated Progress 1 report.
+[confirm_fs.py](confirm_fs.py) compares the original harmonic decision with equal-duration missing-fundamental checks, full-record 1x-5x relative errors/prominence, missing-RPM speed-range stability, Welch roll-off, duration and supporting peer speeds. Install `requirements-d3.txt`, then run `python confirm_fs.py --publish-dir docs/evidence/d3` with the private manifest and raw recordings. Full private outputs stay in ignored `output/d3/`; [sanitized evidence](docs/evidence/d3/) includes the numeric manifest, six-case comparison, 300 dpi figure, 106-word paragraph and run instructions.
 
-On the selected 16 recordings, the declared harmonic criteria support nine rates at 12 kHz and one at 48 kHz. One recording supports competing rates, two lack their own RPM, and three fail the dominant-harmonic criteria; those six rates remain empty. These are conditional physical-model results. No sample rate is copied from a filename or web rate table, and no unresolved recording is silently resampled.
+The extended rules support eleven recordings at 12 kHz and three at 48 kHz. All ten previously accepted choices remain unchanged. Two remain unresolved: one missing-RPM recording supports stable speed-range peaks under both hypotheses; one relative harmonic error advantage is 1.956, below the declared 2.0 margin. Duration and roll-off rescale with the candidate Fs and cannot supply independent timing proof. The missing-fundamental model is explicitly conditional because real sub-shaft vibration is possible. No filename/web sampling-rate table is consulted, and unresolved recordings are not resampled.
+
+The integrated Progress 1 report and submission bundle have been updated with these results. Earlier review-named local submissions are removed after verification. D1 hardware evidence and the two unresolved D3 cases remain explicit in the current report.
 
 ## Start here
 

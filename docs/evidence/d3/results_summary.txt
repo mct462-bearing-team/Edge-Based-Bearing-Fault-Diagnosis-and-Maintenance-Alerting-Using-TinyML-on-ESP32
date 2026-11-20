@@ -1,0 +1,22 @@
+D3 EXTENDED CHECKS
+Rates are conditional physical-model evidence, not measured clock timestamps.
+
+class_index  fs_status                               confirmed_fs_hz
+0            confirmed_by_harmonic_model             48000              1
+             confirmed_by_missing_fundamental_model  48000              1
+             confirmed_by_speed_range_model          48000              1
+             missing_rpm_unresolved                                     1
+1            confirmed_by_harmonic_model             12000              4
+2            confirmed_by_harmonic_model             12000              4
+3            ambiguous_extended_checks                                  1
+             confirmed_by_harmonic_model             12000              1
+             confirmed_by_relative_harmonics         12000              2
+
+UNRESOLVED:
+R05: No recorded RPM; speed-range candidates remain competing or insufficient; duration/rolloff cannot independently establish Fs
+R12: Relative error/prominence margins or missing-fundamental checks do not select one reliable hypothesis
+
+Previously accepted rates changed: 0
+Healthy and faulty recordings are decided independently; compare the per-class table above. No class-wide rate is assumed.
+Supported healthy rates=[48000]; supported faulty rates=[12000]; supported sets differ=True. Unresolved recordings remain excluded from these sets.
+Roll-off and duration are derived under each candidate Fs and are not independent confirmations.

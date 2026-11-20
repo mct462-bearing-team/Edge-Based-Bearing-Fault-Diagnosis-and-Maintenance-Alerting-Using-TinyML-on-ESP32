@@ -3,6 +3,7 @@
 *.c text eol=lf
 *.cpp text eol=lf
 *.h text eol=lf
+*.ino text eol=lf
 *.json text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
@@ -16,6 +17,7 @@
 *.tflite binary
 *.mat binary
 *.pdf binary
+*.zip binary
 .gitattributes text eol=lf
 .gitignore text eol=lf
 .github/CODEOWNERS text eol=lf
