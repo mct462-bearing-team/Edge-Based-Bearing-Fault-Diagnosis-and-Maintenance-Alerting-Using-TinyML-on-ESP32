@@ -1,4 +1,9 @@
-"""Validate a private CWRU manifest; never open 3 HP final-test samples."""
+"""Validate private source metadata; never open 3 HP final-test samples.
+
+original_sample_rate_hz is legacy provenance, not a processing authority.
+Progress 2 uses ml.prepare's explicit policy/enriched derived manifest. Never
+silently interpret the old healthy 12000 entries as independently confirmed.
+"""
 import argparse
 import csv
 import hashlib

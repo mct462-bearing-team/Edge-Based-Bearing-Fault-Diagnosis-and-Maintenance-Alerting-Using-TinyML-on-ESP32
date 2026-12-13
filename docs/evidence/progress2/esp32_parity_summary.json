@@ -1,0 +1,25 @@
+{
+  "execution": "esp32",
+  "board_id": "esp32-e08cfe5df634",
+  "cpu_mhz": 160,
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "windows": 20,
+  "same_class_windows": 20,
+  "all_features_pass": true,
+  "feature_us": {
+    "n": 20,
+    "mean": 53353.95,
+    "maximum": 53608.0,
+    "median": 53403.0,
+    "p95": 53588.0
+  },
+  "inference_us": {
+    "n": 20,
+    "mean": 832.4,
+    "maximum": 1161.0,
+    "median": 701.0,
+    "p95": 1161.0
+  },
+  "zero_policy": "1% relative with absolute floor 1e-5 near zero; accepted by requester for Progress 2 (P2-ACCEPT-20261214)",
+  "passed": true
+}

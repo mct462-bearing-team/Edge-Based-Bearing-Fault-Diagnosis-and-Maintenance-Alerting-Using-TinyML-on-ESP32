@@ -1,0 +1,132 @@
+{
+  "policy": "progress1-provisional-healthy48k-fault12k-v1",
+  "status": "PROVISIONAL_PC_ONLY",
+  "source_manifest_sha256": "37eba11abfc43577239b1eb3eae050e7c6ed531a1f70ec036f7bf99d1a7f6314",
+  "preparation_code_sha256": "1e5430dfb63e75d68e30644c15106d4fc7c19b76df662a02e7feb82f763ce75e",
+  "split_assigned_before_windowing": true,
+  "original_manifest_unchanged": true,
+  "loaded_recordings": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12"
+  ],
+  "loaded_hp": [
+    0,
+    1,
+    2
+  ],
+  "final_waveform_reads": 0,
+  "total_windows": {
+    "train": 442,
+    "validation": 236,
+    "final": 237
+  },
+  "final_counts_metadata_only": true,
+  "window_samples": 2048,
+  "hop_samples": 2048,
+  "target_fs_hz": 12000,
+  "source_rate_acceptance_pending": true,
+  "source_sample_unit": "CWRU source acceleration unit; calibration not inferred",
+  "private_artifact_hashes": {
+    "train_windows": "c864af7f8624961092804eea12a63b3e19b35b498d6fe1aeeddbf87294ae8340",
+    "train_features": "796c8214d35420dd9a363b91e6e3f769d9715eab80bfdde358e833352f6fabbf",
+    "validation_windows": "04019281450b098ec184b358bd1d181920cc20cce9146e610b3438f59caab011",
+    "validation_features": "28592410275c28ac1b2e6ab59e2433c80167412fd8a7c463faa5b6b430c80212"
+  },
+  "counts": [
+    {
+      "split": "train",
+      "class_index": 0,
+      "recordings": 2,
+      "windows": 88,
+      "status": "prepared"
+    },
+    {
+      "split": "train",
+      "class_index": 1,
+      "recordings": 2,
+      "windows": 118,
+      "status": "prepared"
+    },
+    {
+      "split": "train",
+      "class_index": 2,
+      "recordings": 2,
+      "windows": 118,
+      "status": "prepared"
+    },
+    {
+      "split": "train",
+      "class_index": 3,
+      "recordings": 2,
+      "windows": 118,
+      "status": "prepared"
+    },
+    {
+      "split": "validation",
+      "class_index": 0,
+      "recordings": 1,
+      "windows": 59,
+      "status": "prepared"
+    },
+    {
+      "split": "validation",
+      "class_index": 1,
+      "recordings": 1,
+      "windows": 59,
+      "status": "prepared"
+    },
+    {
+      "split": "validation",
+      "class_index": 2,
+      "recordings": 1,
+      "windows": 59,
+      "status": "prepared"
+    },
+    {
+      "split": "validation",
+      "class_index": 3,
+      "recordings": 1,
+      "windows": 59,
+      "status": "prepared"
+    },
+    {
+      "split": "final",
+      "class_index": 0,
+      "recordings": 1,
+      "windows": 59,
+      "status": "metadata_only_deferred"
+    },
+    {
+      "split": "final",
+      "class_index": 1,
+      "recordings": 1,
+      "windows": 60,
+      "status": "metadata_only_deferred"
+    },
+    {
+      "split": "final",
+      "class_index": 2,
+      "recordings": 1,
+      "windows": 59,
+      "status": "metadata_only_deferred"
+    },
+    {
+      "split": "final",
+      "class_index": 3,
+      "recordings": 1,
+      "windows": 59,
+      "status": "metadata_only_deferred"
+    }
+  ],
+  "preparation_id": "1ecbd0529605f73454546ffdeac144ce2b7864f708e938538ee7af5185299da4"
+}

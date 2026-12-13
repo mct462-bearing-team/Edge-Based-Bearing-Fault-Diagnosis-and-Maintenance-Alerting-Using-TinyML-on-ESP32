@@ -247,3 +247,12 @@ __marimo__/
 /Hand_offs/
 /output/milestone1/
 /output/d3/
+/output/progress2/
+/Progress 2.pdf
+/MCT462_Progress1_Technical_Report.pdf
+/firmware/managed_components/
+/firmware/main/generated/
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+/configs/device_network.local.json
+/tmp/

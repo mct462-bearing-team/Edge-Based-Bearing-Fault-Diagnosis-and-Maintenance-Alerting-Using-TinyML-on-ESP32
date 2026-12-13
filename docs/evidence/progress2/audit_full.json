@@ -1,0 +1,19 @@
+{
+  "scope": "full",
+  "passed": false,
+  "checks": {
+    "split_rate_policy_and_source_integrity": "PASS",
+    "train_only_normalization_and_model_hash": "PASS",
+    "host_integration_and_fault_accounting": "PASS",
+    "runtime_ids_headers_and_public_store_privacy": "PASS",
+    "real_ESP32_raw_features_parity_timing_and_recovery": "PASS_EXPERIMENTS_UNSIGNED_GATE",
+    "same_board_V1_V5_and_three_person_G6": "BLOCKED"
+  },
+  "failures": [
+    "V2-V5 comparison and the A/B/C G6 freeze are not complete; these are outside the Progress 2 device experiment audit."
+  ],
+  "source_rate_acceptance": "PENDING; provisional work authorized by user, no independent clock proof",
+  "contract_approval": "PENDING",
+  "hardware_gates": "NOT_PASSED",
+  "final_waveform_reads": 0
+}

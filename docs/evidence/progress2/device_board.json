@@ -1,0 +1,16 @@
+{
+  "type": "board",
+  "execution": "esp32",
+  "board_id": "esp32-e08cfe5df634",
+  "chip_model": "ESP32",
+  "chip_revision": 301,
+  "cores": 2,
+  "cpu_mhz": 160,
+  "flash_bytes": 4194304,
+  "free_heap": 100024,
+  "arena_bytes": 32768,
+  "idf_version": "v6.1",
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "normalization_sha256": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70",
+  "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c"
+}

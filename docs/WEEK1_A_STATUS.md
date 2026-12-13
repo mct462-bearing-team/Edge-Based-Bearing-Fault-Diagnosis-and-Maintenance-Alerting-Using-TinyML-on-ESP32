@@ -1,5 +1,15 @@
 # Member A — week 1 hand-off status
 
+## Current Progress 2 implementation (13 December 2026)
+
+Week-one feature mathematics and ten synthetic fixtures are reused unchanged.
+The laptop pipeline, normalization, V1 export, private parity key and PC tools
+are now implemented; see `docs/PROGRESS2_PC_GUIDE.md`. The new Progress 1 report's
+explicit provisional healthy48k/fault12k working policy is separate from the
+older D3 diagnostics below. The old private CSV is not rewritten. Real-board
+parity/device timing, source-rate acceptance and three-person contracts remain
+open; host results do not close G1-G3. No 3 HP waveform is loaded by Progress 2.
+
 ## Progress 1 update on 20 November 2026
 
 Progress 1 D2 confirms that one consistent fault size per class and a constant outer-race position are sufficient. The current sixteen-file subset meets those selection rules. The report builder now produces the team sheet, D3 rate audit, D4 signal plots, D5 counts, D6 diagram/feature rationales, local complete manifest, and sanitized shared outputs in `deliverables/milestone1/`. The physical board check source is ready; the actual readings and screenshot require a connected board.

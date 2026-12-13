@@ -1,0 +1,14 @@
+{
+  "execution": "native_windows_host",
+  "not_device_evidence": true,
+  "windows": 246,
+  "features": 17,
+  "all_features_within_1percent": true,
+  "packet_cases": 15,
+  "all_packet_cases_passed": true,
+  "source_hashes": {
+    "firmware/main/features.cpp": "5f1340a3b6a6bec19be1b64907b36380eb0154289925086327394f0352485431",
+    "firmware/main/protocol.cpp": "3453a5bed580f103d0d257ebb364ea06c9fad842742da5c08d925e1db8b7f0b4",
+    "firmware/host_check.cpp": "0dab15f8e57de6050a539384c4f71e4d52670eb5a4e0187f1a594e235aa477df"
+  }
+}

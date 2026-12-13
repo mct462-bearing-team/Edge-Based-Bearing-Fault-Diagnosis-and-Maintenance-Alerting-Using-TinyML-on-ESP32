@@ -1,0 +1,17 @@
+report_id,hp,class_index,split,sample_count,working_source_fs_hz,source_fs_assumed_hz,confirmed_fs_hz,fs_status,previous_d3_status,prepared_fs_hz,prepared_samples,window_count,tail,execution
+R01,0,0,train,243938,48000,48000,,PROVISIONAL_48K_NOT_CONFIRMED,confirmed_by_missing_fundamental_model,12000,60985,29,1593,prepared_from_original_MAT
+R02,0,1,train,121265,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,121265,59,433,prepared_from_original_MAT
+R03,0,2,train,121991,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,121991,59,1159,prepared_from_original_MAT
+R04,0,3,train,122571,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,122571,59,1739,prepared_from_original_MAT
+R05,1,0,train,483903,48000,48000,,PROVISIONAL_48K_NOT_CONFIRMED,missing_rpm_unresolved,12000,120976,59,144,prepared_from_original_MAT
+R06,1,1,train,121991,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,121991,59,1159,prepared_from_original_MAT
+R07,1,2,train,122426,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,122426,59,1594,prepared_from_original_MAT
+R08,1,3,train,121410,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_relative_harmonics,12000,121410,59,578,prepared_from_original_MAT
+R09,2,0,validation,485063,48000,48000,,PROVISIONAL_48K_NOT_CONFIRMED,confirmed_by_speed_range_model,12000,121266,59,434,prepared_from_original_MAT
+R10,2,1,validation,122136,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,122136,59,1304,prepared_from_original_MAT
+R11,2,2,validation,121410,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,121410,59,578,prepared_from_original_MAT
+R12,2,3,validation,121556,12000,,,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,ambiguous_extended_checks,12000,121556,59,724,prepared_from_original_MAT
+R13,3,0,final,485643,48000,48000,,PROVISIONAL_48K_NOT_CONFIRMED,confirmed_by_harmonic_model,12000,121411,59,579,DEFERRED_G6_METADATA_ONLY
+R14,3,1,final,122917,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,122917,60,37,DEFERRED_G6_METADATA_ONLY
+R15,3,2,final,122571,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_harmonic_model,12000,122571,59,1739,DEFERRED_G6_METADATA_ONLY
+R16,3,3,final,121556,12000,,12000,PROGRESS1_REPORTED_12K_SOURCE_SUPPORT,confirmed_by_relative_harmonics,12000,121556,59,724,DEFERRED_G6_METADATA_ONLY

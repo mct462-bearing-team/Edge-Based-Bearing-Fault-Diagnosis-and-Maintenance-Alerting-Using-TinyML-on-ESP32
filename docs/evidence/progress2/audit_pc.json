@@ -1,0 +1,18 @@
+{
+  "scope": "pc",
+  "passed": true,
+  "checks": {
+    "split_rate_policy_and_source_integrity": "PASS",
+    "train_only_normalization_and_model_hash": "PASS",
+    "host_integration_and_fault_accounting": "PASS",
+    "runtime_ids_headers_and_public_store_privacy": "PASS"
+  },
+  "failures": [],
+  "source_rate_acceptance": "REQUESTER_ACCEPTED_PREPROCESSING_ASSUMPTION_48K_TO_12K",
+  "contract_approval": "REQUESTER_ACCEPTED_V2_FOR_PROGRESS2",
+  "hardware_gates": "NOT_PASSED",
+  "final_waveform_reads": 0,
+  "requester_acceptance": "docs/decisions/PROGRESS2_REQUESTER_ACCEPTANCE.json",
+  "formal_team_signatures_collected": false,
+  "independent_healthy_clock_confirmation": false
+}

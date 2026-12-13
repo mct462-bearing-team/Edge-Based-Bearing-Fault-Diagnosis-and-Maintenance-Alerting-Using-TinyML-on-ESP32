@@ -1,0 +1,67 @@
+{
+  "n": 236,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "confusion_matrix": [
+    [
+      59,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      59,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      59,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      59
+    ]
+  ],
+  "recall": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "precision": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "f1": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "support": [
+    59,
+    59,
+    59,
+    59
+  ],
+  "zero_division": 0,
+  "split": "2_HP_validation",
+  "status": "PROVISIONAL_PC_ONLY",
+  "selected_epoch": 160,
+  "keras_tflite_max_abs_difference": 5.587935447692871e-09,
+  "keras_tflite_class_agreement": 236,
+  "final_waveform_reads": 0,
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "source_rate_policy": "progress1-provisional-healthy48k-fault12k-v1",
+  "normalization_sha256": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70",
+  "preparation_id": "1ecbd0529605f73454546ffdeac144ce2b7864f708e938538ee7af5185299da4",
+  "caveat": "One validation recording per class; correlated windows are not independent trials."
+}

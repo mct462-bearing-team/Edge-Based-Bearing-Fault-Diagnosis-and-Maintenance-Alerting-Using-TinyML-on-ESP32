@@ -1,0 +1,141 @@
+{
+  "n": 236,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "confusion_matrix": [
+    [
+      59,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      59,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      59,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      59
+    ]
+  ],
+  "recall": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "precision": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "f1": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "support": [
+    59,
+    59,
+    59,
+    59
+  ],
+  "zero_division": 0,
+  "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+  "execution": "esp32",
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "expected_windows": 236,
+  "statuses": {
+    "OK": 236,
+    "MISSING": 0,
+    "REJECTED": 0
+  },
+  "coverage": 1.0,
+  "correct_over_all_sent": 1.0,
+  "accuracy_denominator": "matched unique OK results; missing/rejected reported separately",
+  "duplicate_results": 1,
+  "out_of_order_receipts": 0,
+  "invalid_results": 0,
+  "device_counters": {
+    "schema_version": 2,
+    "execution": "esp32",
+    "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+    "next_seq": 236,
+    "accepted_unique": 236,
+    "rejected": 0,
+    "incomplete": 0,
+    "corrupted": 0,
+    "duplicate": 1,
+    "out_of_order": 0,
+    "missing_final": 0,
+    "queue_drops": 0,
+    "free_heap": 36948,
+    "low_water_heap": 24900,
+    "largest_free_block": 31744,
+    "arena_bytes": 32768
+  },
+  "achieved_windows_per_second": 1.0179961005573357,
+  "elapsed_s": 231.82799999999406,
+  "feature_time_us": {
+    "n": 236,
+    "mean": 56427.20338983051,
+    "maximum": 127552.0,
+    "median": 55544.0,
+    "p95": 62031.0
+  },
+  "inference_time_us": {
+    "n": 236,
+    "mean": 1324.593220338983,
+    "maximum": 4128.0,
+    "median": 1180.0,
+    "p95": 1945.0
+  },
+  "end_to_end_ms": {
+    "n": 236,
+    "mean": 950.8262711864579,
+    "maximum": 2421.9999999913853,
+    "median": 1164.0000000043074,
+    "p95": 1421.9999999913853
+  },
+  "timing_source": "ESP32 device timer",
+  "final_waveform_reads": 0,
+  "protocol_status": "v2 DRAFT; A/B/C signature pending",
+  "status_events": [
+    {
+      "online": true,
+      "execution": "esp32",
+      "device_id": "esp32-e08cfe5df634",
+      "firmware_sha": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+      "model_sha": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35"
+    }
+  ],
+  "rate_policy": "progress1-provisional-healthy48k-fault12k-v1",
+  "started_utc": "2026-12-13T22:34:29.346961+00:00",
+  "source_hashes": {
+    "pc/protocol.py": "54fe338ec51ec448ac23ffc1fd72c5c55902cc8b181e06db78ade8036cade896",
+    "pc/replay.py": "19dcd43c7a14a6a063fd293c9c4040513a66383a264e46c1e14f233818d8a046",
+    "pc/mqtt.py": "be9d2e437397145c2e9bd97032cdaaa048d80cbaa8da6307ded0beafc6827a5e",
+    "pc/store.py": "bd50f17f4a6276e8ed55e0b1d0a42296fce9ce87a185f21f8d8326d0c43d9f4b",
+    "pc/alerts.py": "2171adc57b421cef6ec83d721d0854fbc46f169822e44316113bd97d6fadc782",
+    "pc/schedule.py": "f5f2b45c1dfb0b6defbd59bc4377d3b9b110d31a459d65019fc6c96129da4c71",
+    "pc/evaluator.py": "cbab16bb68d346e502b72388dd16c457739ff3bd8d574fad895d30c6af5dc393",
+    "ml/feature_reference.py": "4dbbe6c5333994b9c5a176dbe54749c2992abe199ce63f298d7f0d2f23fc402a",
+    "models/common/normalization_v1.json": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70",
+    "pc/local_broker.py": "43326804a36b4595d1848da992ee88f4c4b1ffbb9f3f37695f0e34b446069f53"
+  },
+  "board_id": "esp32-e08cfe5df634",
+  "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+  "matches_pc_baseline": true
+}

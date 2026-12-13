@@ -1,0 +1,13 @@
+{
+  "status": "GENERATED_NOT_YET_MEASURED",
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "normalization_sha256": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70",
+  "files": {
+    "build_identity.h": "34d9c6ef5999849bc25af9fe3389e9fecb4cebbaec7113fb9a5f94157c163fff",
+    "golden_windows.h": "dd24675458fbcb1ff0e66a1e2e0fe849a76fe7fa95d282f324b46492b4c51a6a",
+    "norm_constants.h": "7427ec8151c2b068a2ce013e401a9685c2e4782793e216f8215a8b3f24e52b2d",
+    "raw_validation_windows.h": "5cb600b2a7ede8c06cd432287b6dfd6ef6d570b5cf6ea73d509e10c0896c43c1",
+    "v1_fp32.h": "3aa699718e16f908b93918e74d53f78b7ea2cf2c455a664327407940c4d187a8"
+  },
+  "raw_labels_in_firmware": false
+}

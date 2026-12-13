@@ -1,0 +1,42 @@
+[
+  {
+    "file": "S06_live_clean_dashboard.jpg",
+    "dimensions": [
+      548,
+      3590
+    ],
+    "sha256": "e005e21bfd3be8ed6c9ceeb4686e858d4b644ff79dc396639249cc7326c6cfa2",
+    "captured_utc": "2026-12-13T22:36:40.441000+00:00",
+    "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+    "execution": "esp32",
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "source_url": "http://127.0.0.1:8502/",
+    "note": "Actual browser screenshot during clean run; predictions only, not ground truth"
+  },
+  {
+    "file": "S06_live_clean_overview.jpg",
+    "dimensions": [
+      549,
+      1100
+    ],
+    "sha256": "431d6f9c4bc621d178ca27f380f747af40e04442f11bf36d2835f7e9eaee8bfd",
+    "captured_utc": "2026-12-13T22:37:20.585488+00:00",
+    "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+    "execution": "esp32",
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "source_url": "http://127.0.0.1:8502/",
+    "note": "Actual browser screenshot during clean run; predictions only, not ground truth"
+  },
+  {
+    "file": "S09_completed_alert_overview.jpg",
+    "sha256": "744e64a37a22a7a67fb27c1356cccfa0186cd47231a57c29b8510776110ee45f",
+    "captured_utc": "2026-12-13T22:47:33.862Z",
+    "run_id": "dfffde87-e957-4827-ad2f-d9344855902f",
+    "execution": "esp32",
+    "board_id": "esp32-e08cfe5df634",
+    "source_url": "http://127.0.0.1:8502/",
+    "note": "Actual completed alert experiment; retained results, not live ongoing inference."
+  }
+]

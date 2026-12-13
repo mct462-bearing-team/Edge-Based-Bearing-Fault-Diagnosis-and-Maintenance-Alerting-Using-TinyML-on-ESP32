@@ -1,0 +1,11 @@
+{
+  "seed": 462,
+  "epochs": 160,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "layers": [17, 32, 16, 4],
+  "selection": "maximum 2 HP macro-F1; ties use lowest validation cross-entropy",
+  "class_weight": "n_train / (4 * class_training_count)",
+  "normalization_std_floor": 0.000001,
+  "contract_status": "draft_A_B_C_approval_pending"
+}

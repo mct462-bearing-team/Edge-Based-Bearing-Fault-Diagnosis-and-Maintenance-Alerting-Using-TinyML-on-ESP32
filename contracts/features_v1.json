@@ -1,0 +1,139 @@
+{
+  "version": "features_v1",
+  "status": "REQUESTER_ACCEPTED_FOR_PROGRESS2",
+  "reference_sha256": "4dbbe6c5333994b9c5a176dbe54749c2992abe199ce63f298d7f0d2f23fc402a",
+  "input_samples": 2048,
+  "sampling_hz": 12000,
+  "input_dtype": "float32 little-endian",
+  "output_dtype": "float32",
+  "python_accumulation": "float64 after float32 input conversion",
+  "population_moments": true,
+  "fft_length": 2048,
+  "window": "symmetric Hann: 0.5*(1-cos(2*pi*n/(2048-1)))",
+  "fft_scaling": "unnormalized",
+  "power": "real^2+imag^2",
+  "positive_bins": "1..1024; DC excluded, Nyquist included",
+  "frequency": "k*12000/2048 Hz",
+  "p": "P/sum(P), all zero when total<=1e-12",
+  "epsilon": 1e-12,
+  "bands_hz": [
+    [
+      0,
+      1000
+    ],
+    [
+      1000,
+      3000
+    ],
+    [
+      3000,
+      6000
+    ]
+  ],
+  "golden_tolerance": "abs(B-A)<=max(1e-5,1e-3*abs(A)); proposed, not measured",
+  "progress2_tolerance": "abs(device-PC)<=max(1e-5,0.01*abs(PC)); measured on 20 physical-device windows; requester accepted",
+  "features": [
+    {
+      "index": 1,
+      "name": "mean",
+      "formula": "mean(x)",
+      "unit": "source acceleration unit"
+    },
+    {
+      "index": 2,
+      "name": "std",
+      "formula": "sqrt(mean((x-mean(x))^2))",
+      "unit": "source acceleration unit"
+    },
+    {
+      "index": 3,
+      "name": "rms",
+      "formula": "sqrt(mean(x^2))",
+      "unit": "source acceleration unit"
+    },
+    {
+      "index": 4,
+      "name": "absolute_peak",
+      "formula": "max(abs(x))",
+      "unit": "source acceleration unit"
+    },
+    {
+      "index": 5,
+      "name": "peak_to_peak",
+      "formula": "max(x)-min(x)",
+      "unit": "source acceleration unit"
+    },
+    {
+      "index": 6,
+      "name": "skewness",
+      "formula": "m3/m2^1.5 if m2>1e-12 else 0",
+      "unit": "dimensionless"
+    },
+    {
+      "index": 7,
+      "name": "excess_kurtosis",
+      "formula": "m4/m2^2-3 if m2>1e-12 else 0",
+      "unit": "dimensionless"
+    },
+    {
+      "index": 8,
+      "name": "crest_factor",
+      "formula": "peak/max(rms,1e-12)",
+      "unit": "dimensionless"
+    },
+    {
+      "index": 9,
+      "name": "shape_factor",
+      "formula": "rms/max(mean(abs(x)),1e-12)",
+      "unit": "dimensionless"
+    },
+    {
+      "index": 10,
+      "name": "impulse_factor",
+      "formula": "peak/max(mean(abs(x)),1e-12)",
+      "unit": "dimensionless"
+    },
+    {
+      "index": 11,
+      "name": "spectral_centroid_hz",
+      "formula": "sum(f*P)/sum(P) if sum(P)>1e-12 else 0",
+      "unit": "Hz"
+    },
+    {
+      "index": 12,
+      "name": "spectral_spread_hz",
+      "formula": "sqrt(sum((f-centroid)^2*P)/sum(P)) if sum(P)>1e-12 else 0",
+      "unit": "Hz"
+    },
+    {
+      "index": 13,
+      "name": "spectral_entropy",
+      "formula": "-sum(p*ln(p))/ln(1024), zero probabilities contribute 0",
+      "unit": "dimensionless"
+    },
+    {
+      "index": 14,
+      "name": "dominant_frequency_hz",
+      "formula": "frequency at first maximum P; zero when total<=1e-12",
+      "unit": "Hz"
+    },
+    {
+      "index": 15,
+      "name": "low_band_power",
+      "formula": "sum(P where 0<f<1000)",
+      "unit": "source acceleration unit squared; unnormalized FFT power sum"
+    },
+    {
+      "index": 16,
+      "name": "mid_band_power",
+      "formula": "sum(P where 1000<=f<3000)",
+      "unit": "source acceleration unit squared; unnormalized FFT power sum"
+    },
+    {
+      "index": 17,
+      "name": "high_band_power",
+      "formula": "sum(P where 3000<=f<=6000)",
+      "unit": "source acceleration unit squared; unnormalized FFT power sum"
+    }
+  ]
+}

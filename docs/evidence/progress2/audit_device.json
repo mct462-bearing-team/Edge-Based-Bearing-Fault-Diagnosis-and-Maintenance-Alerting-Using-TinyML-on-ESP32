@@ -1,0 +1,23 @@
+{
+  "scope": "progress2_device_experiments",
+  "passed": true,
+  "checks": {
+    "same_physical_board_model_and_build": "PASS",
+    "genuine_20_window_parity_and_timer_capture": "PASS",
+    "full_236_window_device_validation": "PASS",
+    "real_packet_faults_LWT_and_recovery": "PASS",
+    "real_healthy_to_fault_alert_experiment": "PASS"
+  },
+  "failures": [],
+  "board_id": "esp32-e08cfe5df634",
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+  "contract_approval": "REQUESTER_ACCEPTED_V2_FOR_PROGRESS2",
+  "source_rate_acceptance": "REQUESTER_ACCEPTED_PREPROCESSING_ASSUMPTION_48K_TO_12K",
+  "physical_board_photo": "PENDING",
+  "project_gate_signed": false,
+  "final_waveform_reads": 0,
+  "requester_acceptance": "docs/decisions/PROGRESS2_REQUESTER_ACCEPTANCE.json",
+  "formal_team_signatures_collected": false,
+  "independent_healthy_clock_confirmation": false
+}

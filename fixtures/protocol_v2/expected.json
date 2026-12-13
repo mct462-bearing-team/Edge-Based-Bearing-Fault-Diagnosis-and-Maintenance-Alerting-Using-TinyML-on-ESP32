@@ -1,0 +1,102 @@
+{
+  "status": "DRAFT_V2_SYNTHETIC_TEST_ONLY",
+  "packet_bytes": 8256,
+  "scale": 1.0,
+  "crc_check_123456789": "CBF43926",
+  "fixed_ids_for_fixtures_only": true,
+  "runtime_uses_fresh_uuid4": true,
+  "packets_sha256": "5053789c822d2bea9268c285ed3cbfafdbe6710ec14e4abd89bf1bc86b6db073",
+  "payload_feature_reference": "fixtures/golden/expected.json",
+  "fixtures": [
+    {
+      "fixture_id": "synthetic-01",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000002",
+      "seq": 0,
+      "offset_bytes": 0,
+      "packet_sha256": "61a7cef3e4c88927fb0f5eeee630b4376e478084435e6bc06408f5291763aaa1",
+      "packet_crc32": "2EB5478D"
+    },
+    {
+      "fixture_id": "synthetic-02",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000003",
+      "seq": 1,
+      "offset_bytes": 8256,
+      "packet_sha256": "3bf460e923b211d695afe1adeee1eb40bc207f5564a81c9f60ea0c564bb5b83e",
+      "packet_crc32": "7BEA58F9"
+    },
+    {
+      "fixture_id": "synthetic-03",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000004",
+      "seq": 2,
+      "offset_bytes": 16512,
+      "packet_sha256": "e10139fbf3df9b3bdfaace22ab5ebb8b69c33f8068ccabc12af59e2b6b494dbd",
+      "packet_crc32": "DCDEC898"
+    },
+    {
+      "fixture_id": "synthetic-04",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000005",
+      "seq": 3,
+      "offset_bytes": 24768,
+      "packet_sha256": "2ac8cea6b21e4c19b2ab8855d7e2de15ff5a417134c3db73d3564df4538b5dc6",
+      "packet_crc32": "BC829BCE"
+    },
+    {
+      "fixture_id": "synthetic-05",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000006",
+      "seq": 4,
+      "offset_bytes": 33024,
+      "packet_sha256": "bb98c933ed7dbb6437554f733c775c50476dd4abcada721f19fb57fbe1feee3e",
+      "packet_crc32": "89A53257"
+    },
+    {
+      "fixture_id": "synthetic-06",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000007",
+      "seq": 5,
+      "offset_bytes": 41280,
+      "packet_sha256": "507e435ca768b3f82a67a7bb69d527315a8e60881eb1ca5210f6727ebd5f2014",
+      "packet_crc32": "AF822D4E"
+    },
+    {
+      "fixture_id": "synthetic-07",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000008",
+      "seq": 6,
+      "offset_bytes": 49536,
+      "packet_sha256": "40e78576b9a989d802b0a25883476e1bcc1ec682ca94468b8f8961f788983767",
+      "packet_crc32": "75FB9840"
+    },
+    {
+      "fixture_id": "synthetic-08",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000009",
+      "seq": 7,
+      "offset_bytes": 57792,
+      "packet_sha256": "2efce59ce50064bd07afcf7329341f7e6be875ffb3997705e17c3f324c9891f8",
+      "packet_crc32": "815A2BD5"
+    },
+    {
+      "fixture_id": "synthetic-09",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000010",
+      "seq": 8,
+      "offset_bytes": 66048,
+      "packet_sha256": "760d4459c1b56e0876a83b5ee2bfb9e1d6fba77e394cdd5caafefef37b77d633",
+      "packet_crc32": "AC344C97"
+    },
+    {
+      "fixture_id": "synthetic-10",
+      "run_id": "46200000-0000-4000-8000-000000000001",
+      "window_id": "46200000-0000-4000-8000-000000000011",
+      "seq": 9,
+      "offset_bytes": 74304,
+      "packet_sha256": "b8b7399240a16fde5033462ccb43b68842a45d3b25327c5dace9455d718a37e3",
+      "packet_crc32": "A80AF3EA"
+    }
+  ]
+}

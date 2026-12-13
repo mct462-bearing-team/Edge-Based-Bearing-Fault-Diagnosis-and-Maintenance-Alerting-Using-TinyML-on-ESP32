@@ -22,3 +22,18 @@
 .gitignore text eol=lf
 .github/CODEOWNERS text eol=lf
 *.txt text eol=lf
+
+# Preserve the exact bytes covered by measured evidence/acceptance hashes.
+# A line-ending conversion would invalidate source/model/provenance checks.
+ml/** -text
+pc/** -text
+firmware/** -text
+models/** -text
+contracts/** -text
+fixtures/** -text
+docs/evidence/progress2/** -text
+docs/decisions/PROGRESS2_REQUESTER_ACCEPTANCE.json -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gz binary

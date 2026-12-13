@@ -1,0 +1,8 @@
+{
+  "ssid": "YOUR_PRIVATE_WIFI",
+  "password": "ENTER_LOCALLY_ONLY",
+  "host": "YOUR_PC_PRIVATE_IPV4",
+  "port": 1883,
+  "username": "",
+  "mqtt_password": ""
+}

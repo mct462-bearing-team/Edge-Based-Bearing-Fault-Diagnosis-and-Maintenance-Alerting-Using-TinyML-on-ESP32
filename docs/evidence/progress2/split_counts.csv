@@ -1,0 +1,13 @@
+split,class_index,recordings,windows,status
+train,0,2,88,prepared
+train,1,2,118,prepared
+train,2,2,118,prepared
+train,3,2,118,prepared
+validation,0,1,59,prepared
+validation,1,1,59,prepared
+validation,2,1,59,prepared
+validation,3,1,59,prepared
+final,0,1,59,metadata_only_deferred
+final,1,1,60,metadata_only_deferred
+final,2,1,59,metadata_only_deferred
+final,3,1,59,metadata_only_deferred

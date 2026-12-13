@@ -1,0 +1,124 @@
+{
+  "variant": "V1",
+  "status": "PROVISIONAL_PC_ONLY_A_B_C_APPROVAL_PENDING",
+  "input_shape": [
+    1,
+    17
+  ],
+  "output_shape": [
+    1,
+    4
+  ],
+  "input_dtype": "float32",
+  "output_dtype": "float32",
+  "class_names": [
+    "Healthy",
+    "Inner race",
+    "Outer race",
+    "Ball"
+  ],
+  "parameters": 1172,
+  "layers": [
+    17,
+    32,
+    16,
+    4
+  ],
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "raw_model_bytes": 6788,
+  "gzip_model_bytes": 5350,
+  "deployed_flash_bytes": null,
+  "esp32_feature_time_us": null,
+  "esp32_inference_time_us": null,
+  "normalization_sha256": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70",
+  "feature_reference_sha256": "4dbbe6c5333994b9c5a176dbe54749c2992abe199ce63f298d7f0d2f23fc402a",
+  "config": {
+    "seed": 462,
+    "epochs": 160,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "layers": [
+      17,
+      32,
+      16,
+      4
+    ],
+    "selection": "maximum 2 HP macro-F1; ties use lowest validation cross-entropy",
+    "class_weight": "n_train / (4 * class_training_count)",
+    "normalization_std_floor": 1e-06,
+    "contract_status": "draft_A_B_C_approval_pending"
+  },
+  "config_sha256": "50e45fffcb28e691c7d5aa8dde034143af4b4e273d778e61f076029c2764c201",
+  "training_code_sha256": "8cfd1a473396fac2541f8cbfcf74033427b6e53c68862b0483c1126ab5d7fc83",
+  "source_rate_policy": "progress1-provisional-healthy48k-fault12k-v1",
+  "validation_metrics": {
+    "n": 236,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        59,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        59,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        59,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        59
+      ]
+    ],
+    "recall": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "precision": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "f1": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "support": [
+      59,
+      59,
+      59,
+      59
+    ],
+    "zero_division": 0,
+    "split": "2_HP_validation",
+    "status": "PROVISIONAL_PC_ONLY",
+    "selected_epoch": 160,
+    "keras_tflite_max_abs_difference": 5.587935447692871e-09,
+    "keras_tflite_class_agreement": 236,
+    "final_waveform_reads": 0,
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "source_rate_policy": "progress1-provisional-healthy48k-fault12k-v1",
+    "normalization_sha256": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70",
+    "preparation_id": "1ecbd0529605f73454546ffdeac144ce2b7864f708e938538ee7af5185299da4",
+    "caveat": "One validation recording per class; correlated windows are not independent trials."
+  },
+  "python": "3.11.9",
+  "tensorflow": "2.14.1",
+  "numpy": "1.26.4"
+}

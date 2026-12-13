@@ -1,0 +1,4 @@
+mode,run_id,execution,expected,ok,rejected,missing,coverage,accuracy_on_ok,macro_f1_fixed_four_classes,feature_mean_us,inference_mean_us,timing_source,windows_per_second,model_sha256
+clean,2324ccde-cb7b-4e58-8c29-5c91a1463d95,host_simulation,236,236,0,0,1.0,1.0,1.0,1171.5978813559323,60.99745762711865,"HOST SIMULATION, not ESP32",11.762946717841947,db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35
+faults,9c78d0d9-4368-4e0e-be69-f2d7ba2433e5,host_simulation,20,17,2,1,0.85,1.0,0.25,1525.4117647058824,66.42941176470588,"HOST SIMULATION, not ESP32",2.5906735751274197,db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35
+alert,4b60d3cd-13bb-4050-85ba-088ae1c77177,host_simulation,118,118,0,0,1.0,1.0,0.5,1562.9186440677968,74.16949152542372,"HOST SIMULATION, not ESP32",9.36954105129626,db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35

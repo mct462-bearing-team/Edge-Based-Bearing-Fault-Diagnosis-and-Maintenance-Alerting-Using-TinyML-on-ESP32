@@ -1,0 +1,10 @@
+{
+  "windows": 20,
+  "samples_per_window": 2048,
+  "raw_float_bytes": 163840,
+  "raw_header_sha256": "5cb600b2a7ede8c06cd432287b6dfd6ef6d570b5cf6ea73d509e10c0896c43c1",
+  "contains_labels": false,
+  "device_run": "NOT_MEASURED",
+  "expected_outputs_location": "ignored private evaluator directory",
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35"
+}

@@ -1,0 +1,143 @@
+{
+  "n": 118,
+  "accuracy": 1.0,
+  "macro_f1": 0.5,
+  "confusion_matrix": [
+    [
+      59,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      59,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "recall": [
+    1.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "precision": [
+    1.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "f1": [
+    1.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "support": [
+    59,
+    0,
+    59,
+    0
+  ],
+  "zero_division": 0,
+  "run_id": "4b60d3cd-13bb-4050-85ba-088ae1c77177",
+  "execution": "host_simulation",
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "expected_windows": 118,
+  "statuses": {
+    "OK": 118,
+    "MISSING": 0,
+    "REJECTED": 0
+  },
+  "coverage": 1.0,
+  "correct_over_all_sent": 1.0,
+  "accuracy_denominator": "matched unique OK results; missing/rejected reported separately",
+  "duplicate_results": 0,
+  "out_of_order_receipts": 0,
+  "invalid_results": 0,
+  "device_counters": {
+    "schema_version": 2,
+    "execution": "host_simulation",
+    "run_id": "4b60d3cd-13bb-4050-85ba-088ae1c77177",
+    "next_seq": 118,
+    "accepted_unique": 118,
+    "rejected": 0,
+    "incomplete": 0,
+    "corrupted": 0,
+    "duplicate": 0,
+    "out_of_order": 0,
+    "missing_final": 0
+  },
+  "achieved_windows_per_second": 9.36954105129626,
+  "elapsed_s": 12.593999999997322,
+  "feature_time_us": {
+    "n": 118,
+    "mean": 1562.9186440677968,
+    "maximum": 5876.3,
+    "median": 1325.6,
+    "p95": 3399.7
+  },
+  "inference_time_us": {
+    "n": 118,
+    "mean": 74.16949152542372,
+    "maximum": 1300.0,
+    "median": 52.1,
+    "p95": 159.3
+  },
+  "end_to_end_ms": {
+    "n": 118,
+    "mean": 7.762711864015111,
+    "maximum": 63.00000000919681,
+    "median": 0.0,
+    "p95": 16.00000000325963
+  },
+  "timing_source": "HOST SIMULATION, not ESP32",
+  "final_waveform_reads": 0,
+  "protocol_status": "v2 DRAFT; A/B/C signature pending",
+  "status_events": [
+    {
+      "online": true,
+      "execution": "host_simulation",
+      "device_id": "host-simulator"
+    }
+  ],
+  "rate_policy": "progress1-provisional-healthy48k-fault12k-v1",
+  "started_utc": "2026-12-13T22:12:32.705567+00:00",
+  "source_hashes": {
+    "pc/protocol.py": "54fe338ec51ec448ac23ffc1fd72c5c55902cc8b181e06db78ade8036cade896",
+    "pc/replay.py": "19dcd43c7a14a6a063fd293c9c4040513a66383a264e46c1e14f233818d8a046",
+    "pc/mqtt.py": "be9d2e437397145c2e9bd97032cdaaa048d80cbaa8da6307ded0beafc6827a5e",
+    "pc/store.py": "bd50f17f4a6276e8ed55e0b1d0a42296fce9ce87a185f21f8d8326d0c43d9f4b",
+    "pc/alerts.py": "2171adc57b421cef6ec83d721d0854fbc46f169822e44316113bd97d6fadc782",
+    "pc/schedule.py": "f5f2b45c1dfb0b6defbd59bc4377d3b9b110d31a459d65019fc6c96129da4c71",
+    "pc/evaluator.py": "cbab16bb68d346e502b72388dd16c457739ff3bd8d574fad895d30c6af5dc393",
+    "ml/feature_reference.py": "4dbbe6c5333994b9c5a176dbe54749c2992abe199ce63f298d7f0d2f23fc402a",
+    "models/common/normalization_v1.json": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70",
+    "pc/simulator.py": "c08ab6d580d1e303c991143ae84c9c9e784e1d9b6af5c1c6af1bd696fba7305e",
+    "pc/test_broker.py": "1bbab261039715899c01e1c46675a6f99d16055707151c874a387a73c3f4fab9"
+  },
+  "alert_test": {
+    "rule": "3-of-last-5 faulty; clear after 5 consecutive healthy; provisional, not calibrated search",
+    "healthy_windows": 59,
+    "fault_windows": 59,
+    "false_alert_windows": 0,
+    "false_alert_transitions": 0,
+    "missed_alert": false,
+    "delay_windows": 3,
+    "delay_seconds_actual": 0.14,
+    "delay_seconds_nominal": 0.1
+  }
+}
