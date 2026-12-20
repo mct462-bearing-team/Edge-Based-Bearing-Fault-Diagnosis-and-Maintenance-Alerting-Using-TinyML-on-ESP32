@@ -5,11 +5,14 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pc.common import EVIDENCE, ROOT, read_json, sha, write_json
 from tools.progress2_acceptance import current_status
+from tools.run_source_integrity import verify_run_sources
+from pc.alert_recovery import summarize as summarize_alert_recovery
 
 
 def audit():
     checks = {}
     failures = []
+    historical_sources = {}
     def check(name, fn):
         try:
             fn()
@@ -50,8 +53,7 @@ def audit():
         assert s['firmware_elf_sha256'] == board['firmware_elf_sha256']
         assert s['final_waveform_reads'] == 0 and s['invalid_results'] == 0
         assert s['feature_time_us']['n'] == s['inference_time_us']['n'] == s['statuses']['OK']
-        for name, digest in s['source_hashes'].items():
-            assert sha(ROOT / name) == digest, 'Run source changed: ' + name
+        historical_sources[s['run_id']]=verify_run_sources(s['source_hashes'])
 
     def clean():
         s = read_json(EVIDENCE / 'device_clean_summary.json');run_identity(s)
@@ -79,11 +81,40 @@ def audit():
         assert a['false_alert_windows'] == a['false_alert_transitions'] == 0
         assert not a['missed_alert'] and a['delay_windows'] == 3 and a['delay_seconds_actual'] > 0
     check('real_healthy_to_fault_alert_experiment', alert)
+    def saved_outcomes(s):
+        matches=[p for p in (ROOT/'runs/device_mqtt').glob('*') if (p/'outcomes.json').is_file() and read_json(p/'outcomes.json')['run_id']==s['run_id']]
+        assert len(matches)==1,'Unique actual run folder required'
+        return matches[0],read_json(matches[0]/'outcomes.json')
+    def external_outage():
+        s=read_json(EVIDENCE/'device_physical-outage_summary.json');run_identity(s)
+        folder,out=saved_outcomes(s);a=out['external_outage_test']
+        assert a==s['external_outage_test'] and a['all_windows_ok']
+        assert a['offline_event']['online'] is False and a['online_event']['online'] is True
+        assert a['offline_event']['device_id']==a['online_event']['device_id']==board['board_id']
+        assert a['online_event']['model_sha']==model and a['online_event']['firmware_sha']==board['firmware_elf_sha256']
+        assert a['before_outage_ok']==a['resume_seq']==6 and a['after_reconnect_ok']==34
+        assert s['statuses']==dict(OK=40,MISSING=0,REJECTED=0)
+        assert [w['seq'] for w in out['windows']]==list(range(40)) and all(w['status']=='OK' for w in out['windows'])
+    check('external_AP_outage_and_same_run_resume',external_outage)
+    def recovery():
+        s=read_json(EVIDENCE/'device_alert-recovery_summary.json');run_identity(s)
+        folder,out=saved_outcomes(s)
+        a=summarize_alert_recovery(read_json(folder/'private/key.json'),out,read_json(folder/'private/boundaries.json'))
+        assert a==s['alert_recovery_test'] and a['passed']
+        assert a['trigger_after_fault_windows']==3 and a['clear_after_healthy_windows']==5 and a['reset_boundaries']==0
+        assert s['statuses']==dict(OK=60,MISSING=0,REJECTED=0)
+    check('observed_alert_activation_and_clear_without_reset',recovery)
+    def photos():
+        manifest=read_json(EVIDENCE/'screenshots/20261220_manifest.json')
+        assert any(r['file'].endswith('S02_physical_setup.webp') for r in manifest)
+        for r in manifest:assert sha(EVIDENCE/r['file'])==r['sha256']
+    check('capture_manifest_and_hardware_photo_integrity',photos)
     result = dict(scope='progress2_device_experiments', passed=not failures,
                   checks=checks, failures=failures, board_id=board['board_id'],
                   model_sha256=model, firmware_elf_sha256=board['firmware_elf_sha256'],
                   contract_approval='PENDING', source_rate_acceptance='PENDING',
-                  physical_board_photo='PENDING', project_gate_signed=False,
+                  physical_board_photo='TEAM_SUPPLIED_BENCH_PHOTO_VERIFIED_BY_HASH' if checks['capture_manifest_and_hardware_photo_integrity']=='PASS' else 'PENDING',
+                  historical_run_sources=historical_sources,project_gate_signed=False,
                   final_waveform_reads=0)
     result.update(current_status())
     write_json(EVIDENCE / 'audit_device.json', result)

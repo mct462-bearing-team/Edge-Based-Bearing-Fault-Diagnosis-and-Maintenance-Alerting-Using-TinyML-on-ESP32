@@ -19,7 +19,7 @@ banner; they cannot replace the required physical-device views.
 | S05_mqtt_neutral_messages.png | >=10 actual input messages, neutral topics/UUIDs/header/CRC, no labels | Actual device MQTT capture; raw samples remain raw, not features |
 | S06_live_dashboard_overview.png | ESP32 online, current class/confidence, alert, throughput | http://127.0.0.1:8502/ during real clean/alert run |
 | S07_live_dashboard_counters.png | Counters and feature/inference timing labelled ESP32 | Same real run, bottom panels; run/model hash visible |
-| S08_faults_and_reconnect.png | Actual rejected/duplicate/order/missing counters, offline then online | Real fault run, physical OUTAGE command, device_faults_summary.json |
+| S08_faults_and_reconnect.png | Actual rejected/duplicate/order/missing counters, offline then online | Real fault run, UART-commanded OUTAGE, device_faults_summary.json |
 | S09_maintenance_alert.png | Healthy -> fault transition and active alert | During physical alert run; false-alert/delay values from evaluator |
 | S10_device_evaluation.png | Real run confusion matrix/accuracy/recall/F1, coverage/missing | device_clean_summary.json, compare PC baseline explicitly |
 | S11_build_size.png | Successful firmware build, actual binary/flash size | runs/device_build/build.log and size.log; identify model/build |
@@ -62,8 +62,7 @@ Current local Progress 2 acceptance is recorded by the requester in P2-ACCEPT-20
 - The original UART, build/size/flash and MQTT logs remain private under
   `runs/`. Ten actual browser screenshots now display their archived evidence
   views, with explicit archive labels and source/image hashes. They are not
-  retroactively presented as live terminal sessions. The physical board/module
-  photograph is still required.
+  retroactively presented as live terminal sessions. The actual physical board/bench photograph is now recorded as S02 in the follow-up capture manifest.
 
 ## Completed archived evidence captures
 
@@ -79,7 +78,7 @@ original live clean dashboard and completed alert dashboard are separate images.
 | S04b | `screenshots/S04b_archive_view.jpg` | Twenty genuine neutral-window measurements |
 | S05 | `screenshots/S05_archive_view.jpg` | Ten observed neutral MQTT input messages |
 | S07 | `screenshots/S07_archive_view.jpg` | Actual device counters and stage timing |
-| S08 | `screenshots/S08_archive_view.jpg` | Physical Wi-Fi outage: LWT and reconnect |
+| S08 | `screenshots/S08_archive_view.jpg` | UART-commanded Wi-Fi outage: LWT and reconnect |
 | S09 | `screenshots/S09_archive_view.jpg` | Maintenance alert: measured transition |
 | S10 | `screenshots/S10_archive_view.jpg` | Full device validation: coverage and confusion matrix |
 | S11 | `screenshots/S11_archive_view.jpg` | Successful build, memory size and verified flash |
@@ -87,5 +86,12 @@ original live clean dashboard and completed alert dashboard are separate images.
 `archive_capture_manifest.json` binds each image SHA, HTML page SHA, original
 source SHA, UTC capture time, board, firmware/model and run identities. The
 Windows PowerShell UTF-16 logs are decoded with their original BOM; numeric
-values and source bytes are preserved. S02 (physical board photograph) remains
-outstanding and is not generated or substituted.
+values and source bytes are preserved. S02 was outstanding at the archived capture date; the actual bench photograph is now in the new manifest.
+
+
+Earlier archival revision: S08 generated HTML title is UART-commanded Wi-Fi outage. Original image is retained as archive; its internal title is superseded. New genuine dashboard captures are recorded below.
+
+
+## 20 December 2026 genuine follow-up
+
+See `docs/evidence/progress2/screenshots/20261220_manifest.json` for 15 actual dashboard screenshots and one bench photograph, each tied to the real run ID and image SHA-256. S12-S19 show the clean repeat, S20-S22 the external hotspot outage and reconnect, S23-S26 actual alert recovery. S02 documents the USB-powered board. Unlike S08, the new external outage used the operator-controlled hotspot and did not issue UART OUTAGE. The reference product image is not physical test evidence and is not published without its original source.

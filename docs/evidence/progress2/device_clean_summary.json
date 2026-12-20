@@ -53,7 +53,7 @@
     59
   ],
   "zero_division": 0,
-  "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+  "run_id": "f8f59309-7af0-4909-966c-464d9a04ec58",
   "execution": "esp32",
   "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
   "expected_windows": 236,
@@ -65,49 +65,49 @@
   "coverage": 1.0,
   "correct_over_all_sent": 1.0,
   "accuracy_denominator": "matched unique OK results; missing/rejected reported separately",
-  "duplicate_results": 1,
+  "duplicate_results": 0,
   "out_of_order_receipts": 0,
   "invalid_results": 0,
   "device_counters": {
     "schema_version": 2,
     "execution": "esp32",
-    "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+    "run_id": "f8f59309-7af0-4909-966c-464d9a04ec58",
     "next_seq": 236,
     "accepted_unique": 236,
     "rejected": 0,
     "incomplete": 0,
     "corrupted": 0,
-    "duplicate": 1,
+    "duplicate": 0,
     "out_of_order": 0,
     "missing_final": 0,
     "queue_drops": 0,
-    "free_heap": 36948,
-    "low_water_heap": 24900,
-    "largest_free_block": 31744,
+    "free_heap": 36952,
+    "low_water_heap": 25348,
+    "largest_free_block": 34816,
     "arena_bytes": 32768
   },
-  "achieved_windows_per_second": 1.0179961005573357,
-  "elapsed_s": 231.82799999999406,
+  "achieved_windows_per_second": 1.0965574600755508,
+  "elapsed_s": 215.21900000000005,
   "feature_time_us": {
     "n": 236,
-    "mean": 56427.20338983051,
-    "maximum": 127552.0,
-    "median": 55544.0,
-    "p95": 62031.0
+    "mean": 56101.17796610169,
+    "maximum": 132105.0,
+    "median": 55344.0,
+    "p95": 60669.0
   },
   "inference_time_us": {
     "n": 236,
-    "mean": 1324.593220338983,
-    "maximum": 4128.0,
-    "median": 1180.0,
-    "p95": 1945.0
+    "mean": 1381.677966101695,
+    "maximum": 5104.0,
+    "median": 1177.0,
+    "p95": 2853.0
   },
   "end_to_end_ms": {
     "n": 236,
-    "mean": 950.8262711864579,
-    "maximum": 2421.9999999913853,
-    "median": 1164.0000000043074,
-    "p95": 1421.9999999913853
+    "mean": 877.8432203389823,
+    "maximum": 1813.0000000001019,
+    "median": 1108.9999999999236,
+    "p95": 1375.0
   },
   "timing_source": "ESP32 device timer",
   "final_waveform_reads": 0,
@@ -122,7 +122,7 @@
     }
   ],
   "rate_policy": "progress1-provisional-healthy48k-fault12k-v1",
-  "started_utc": "2026-12-13T22:34:29.346961+00:00",
+  "started_utc": "2026-12-20T17:33:10.838434+00:00",
   "source_hashes": {
     "pc/protocol.py": "54fe338ec51ec448ac23ffc1fd72c5c55902cc8b181e06db78ade8036cade896",
     "pc/replay.py": "19dcd43c7a14a6a063fd293c9c4040513a66383a264e46c1e14f233818d8a046",

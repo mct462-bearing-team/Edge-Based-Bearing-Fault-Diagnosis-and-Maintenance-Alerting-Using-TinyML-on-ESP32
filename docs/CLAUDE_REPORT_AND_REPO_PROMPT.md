@@ -1,5 +1,7 @@
 # Prompt for Claude: final report design and repository organization
 
+> Historical planning prompt only. Superseded by the 20 December live follow-up, current README, revised report and TODO_HARDWARE. Do not regenerate old ZIPs or treat completed captures as missing.
+
 Copy everything below into Claude Code after opening this repository.
 
 ---

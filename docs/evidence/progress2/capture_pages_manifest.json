@@ -131,9 +131,9 @@
   },
   {
     "id": "S08",
-    "title": "Physical Wi-Fi outage: LWT and reconnect",
+    "title": "UART-commanded Wi-Fi outage: LWT and reconnect",
     "page": "capture_pages/S08.html",
-    "page_sha256": "59ca32e0baa9a5e6f6f7a036bead04444f5fc237f06833948c817b2f099eaf0c",
+    "page_sha256": "63729b6594b560d53f7160f96a38c4cf0fe9c98dbc4e193183bca2ccadf981cb",
     "sources": [
       {
         "path": "docs/evidence/progress2/device_faults_summary.json",

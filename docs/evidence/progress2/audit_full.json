@@ -12,8 +12,11 @@
   "failures": [
     "V2-V5 comparison and the A/B/C G6 freeze are not complete; these are outside the Progress 2 device experiment audit."
   ],
-  "source_rate_acceptance": "PENDING; provisional work authorized by user, no independent clock proof",
-  "contract_approval": "PENDING",
+  "source_rate_acceptance": "REQUESTER_ACCEPTED_PREPROCESSING_ASSUMPTION_48K_TO_12K",
+  "contract_approval": "REQUESTER_ACCEPTED_V2_FOR_PROGRESS2",
   "hardware_gates": "NOT_PASSED",
-  "final_waveform_reads": 0
+  "final_waveform_reads": 0,
+  "requester_acceptance": "docs/decisions/PROGRESS2_REQUESTER_ACCEPTANCE.json",
+  "formal_team_signatures_collected": false,
+  "independent_healthy_clock_confirmation": false
 }

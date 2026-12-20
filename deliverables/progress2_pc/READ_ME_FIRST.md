@@ -1,16 +1,12 @@
-# Progress 2 implementation and measured validation
+# Progress 2 technical report (20 December 2026)
 
-Status: REQUESTER ACCEPTED FOR PROGRESS 2; see P2-ACCEPT-20261214.
+Current deliverable: `MCT462_Progress2_Technical_Report.pdf`. Appendix H contains the genuine follow-up evidence. No new ZIP is required; existing earlier packages, if present, are historical and not the current submission. `DELIVERY_SHA256SUMS.txt` verifies the current PDF only. The older `SHA256SUMS.txt` belongs to the historical archive, not this revision.
 
-- Training windows: 442; validation: 236; final: 237 metadata-only.
-- V1 parameters: 1172; raw/gzip bytes: 6788/5350.
-- 2 HP validation accuracy: 1.000000; macro-F1: 1.000000.
-- Full raw MQTT host replay: {'OK': 236, 'MISSING': 0, 'REJECTED': 0}; matches PC baseline.
-- Fault run: {'OK': 17, 'MISSING': 1, 'REJECTED': 2}; host LWT/reconnect and cached duplicate verified.
-- Alert delay: 3 windows / 0.14 host seconds.
-- Final waveform reads: 0. Device measurements: see firmware_build.json, esp32_parity_summary.json and device_*_summary.json.
+- Train: 442 windows; 2 HP validation: 236; 3 HP final: 237 metadata-only.
+- V1 raw/gzip: 6788/5350 bytes; 20-window true device parity, all 17 features passed.
+- Repeat clean 236/236 OK; accuracy/macro-F1 1.0; achieved throughput 1.097 windows/s.
+- External hotspot outage: 6 + 34 = 40/40 OK, LWT and same-board/model reconnect.
+- Alert recovery: 60/60 OK, activate after 3 faults (2.625 s), clear after 5 healthy (5.578 s), no reset.
+- Technical limitations: data replay, single board, no continuous acquisition or final test. B/C/instructor signatures and independent healthy clock proof remain outstanding.
 
-Read docs/PROGRESS2_PC_GUIDE.md and docs/PROGRESS2_HANDOFF_AR.md.
-
-Actual Progress 2 device experiment audit passed: True.
-Physical board photo remains pending. The requester accepted the processing assumption and working contract; separate B/C/instructor signatures are not recorded.
+Evidence: `docs/evidence/progress2/`; reproduction: `docs/PROGRESS2_PC_GUIDE.md`.

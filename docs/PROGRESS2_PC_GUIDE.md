@@ -129,7 +129,7 @@ The new Progress 1 report documents ESP-IDF v6.1, ESP32-D0WD-V3 revision v3.1,
 CPU/flash configuration and identifies the exact model and firmware ELF.
 The native `MCT462-board-check-idf` project is not in this checkout; the older
 Arduino diagnostic is retained as historical source, not the current runtime.
-Physical label/module photo and genuine monitor screenshot remain outstanding.
+Historical measurement evidence is retained. The 20 December live captures and bench photograph are now available; exact module markings are not readable in the bench photo.
 
 Actual device experiments now completed on `esp32-e08cfe5df634`:
 
@@ -179,8 +179,7 @@ kept in ignored local configuration and never compiled into firmware. If
 Windows asks about Python network access, allow the intended private network.
 The command runs clean validation, fault/reconnect and alert checks, retaining
 a dashboard at `http://127.0.0.1:8502/`. Keep its console open to review it.
-Use `docs/REPORT_SCREENSHOTS.md` for the evidence capture list. A physical
-board/module photograph still requires an actual camera image.
+Use `docs/REPORT_SCREENSHOTS.md` for the evidence capture list. The actual camera photograph is now S02 in `screenshots/20261220/`.
 
 A/B/C approval remains required before declaring shared-contract gates.
 `integrity_audit.py --scope full` also includes later V2-V5/G6 work and cannot
@@ -198,3 +197,22 @@ Run tools/start_evidence_review.ps1 from ordinary PowerShell to serve the
 read-only archived evidence views on http://127.0.0.1:8503/capture_pages/.
 Screenshots of those pages are explicitly archived log/measurement views,
 not original live terminal sessions. No test result is simulated or replaced.
+
+## 20 December 2026 follow-up
+
+Use the physical board and its existing V1 firmware. Configure local credentials with `tools/setup_device_network.py`; do not share them. Start the dashboard in a separate PowerShell window:
+
+```powershell
+.\.venv\Scripts\python.exe -m pc.dashboard --port 8502
+```
+
+Open `http://127.0.0.1:8502/?view=full`. In another window run the clean repeat, then reconfigure for a dedicated 2.4 GHz hotspot and run the external interruption. Disable only the dedicated hotspot when prompted, leave USB power connected, wait for the new matching LWT and restore the hotspot when prompted.
+
+```powershell
+.\.venv\Scripts\python.exe tools\run_device_validation.py --mode clean --port COM7 --rate 5 --configure-device
+.\.venv\Scripts\python.exe tools\setup_device_network.py
+.\.venv\Scripts\python.exe tools\run_device_validation.py --mode physical-outage --port COM7 --rate 5 --configure-device
+.\.venv\Scripts\python.exe tools\run_device_validation.py --mode alert-recovery --port COM7 --rate 5
+```
+
+The last two modes are separate tests, not the historical UART-commanded `faults` or healthy-to-fault `alert` modes. Physical outage pauses at sequence 6; new specific-device MQTT offline/online events are required before resumption. Recovery uses 20/20/20 distinct 2 HP windows without a reset; the PC collector must activate on the third fault and clear on the fifth healthy. Software and hardware evidence are kept separate. See `device_physical-outage_summary.json`, `device_alert-recovery_summary.json` and the `20261220_manifest.json` screenshot index. Full clean timing, throughput and end-to-end latency use the saved private evaluator, not estimates from the dashboard.

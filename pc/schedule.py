@@ -10,6 +10,15 @@ import numpy as np
 from pc.common import EVIDENCE, PREP, PRIVATE, read_json, write_json
 
 
+def alert_recovery_indices(source,phase_size=20):
+    # Distinct 2 HP windows: healthy -> outer race -> different healthy windows.
+    normal=sorted([i for i,k in enumerate(source) if k['class_index']==0],key=lambda i:source[i]['offset'])
+    fault=sorted([i for i,k in enumerate(source) if k['class_index']==2],key=lambda i:source[i]['offset'])
+    if phase_size<5 or len(normal)<2*phase_size or len(fault)<phase_size:
+        raise ValueError('Insufficient validation windows for three alert recovery phases')
+    return normal[:phase_size]+fault[:phase_size]+normal[phase_size:2*phase_size]
+
+
 def build(run_dir,order='blocks',seed=462,count=0):
     run_dir=Path(run_dir);run_dir.mkdir(parents=True,exist_ok=False)
     source=read_json(PRIVATE/'validation_key.json')
@@ -29,6 +38,10 @@ def build(run_dir,order='blocks',seed=462,count=0):
         indices=sorted([i for i,k in enumerate(source) if k['class_index']==0],key=lambda i:source[i]['offset'])
         indices+=sorted([i for i,k in enumerate(source) if k['class_index']==2],key=lambda i:source[i]['offset'])
         # Intentionally no reset at the healthy-to-fault transition in this experiment.
+    elif order=='alert-recovery':
+        if count:raise ValueError('Alert recovery uses three fixed 20-window phases; do not truncate')
+        indices=alert_recovery_indices(source)
+        # Keep boundaries empty: no reset at either transition.
     else:raise ValueError('Unknown replay order')
     if count:indices=indices[:count]
     rid=str(uuid.uuid4());public=[];private=[]
@@ -46,5 +59,5 @@ def build(run_dir,order='blocks',seed=462,count=0):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('run_dir',type=Path);p.add_argument('--order',choices=['blocks','windows','alert'],default='blocks');p.add_argument('--seed',type=int,default=462);p.add_argument('--count',type=int,default=0)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('run_dir',type=Path);p.add_argument('--order',choices=['blocks','windows','alert','alert-recovery'],default='blocks');p.add_argument('--seed',type=int,default=462);p.add_argument('--count',type=int,default=0)
     a=p.parse_args();build(a.run_dir,a.order,a.seed,a.count)

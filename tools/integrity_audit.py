@@ -12,6 +12,7 @@ from ml.normalization import fit_normalization
 from pc.common import EVIDENCE,PREP,PRIVATE,ROOT,read_json,sha,write_json
 from pc.protocol import HEADER,runtime_uuid
 from tools.progress2_acceptance import current_status
+from tools.run_source_integrity import verify_run_sources
 
 
 def audit(scope='pc'):
@@ -59,7 +60,7 @@ def audit(scope='pc'):
             assert s['execution']=='host_simulation' and s['final_waveform_reads']==0
             assert s['model_sha256']==baseline['model_sha256']
             assert s['source_hashes'],'Run source hashes missing'
-            for name,value in s['source_hashes'].items():assert sha(ROOT/name)==value,'Run code/constants changed: '+name
+            verify_run_sources(s['source_hashes'])
         clean=read_json(EVIDENCE/'host_clean_summary.json')
         assert clean['matches_pc_baseline'] and clean['statuses']=={'OK':236,'MISSING':0,'REJECTED':0}
         assert clean['confusion_matrix']==baseline['confusion_matrix']

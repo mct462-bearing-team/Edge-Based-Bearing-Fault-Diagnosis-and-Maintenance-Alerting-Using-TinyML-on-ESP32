@@ -1,5 +1,5 @@
 {
-  "relative_run_dir": "runs/device_mqtt/alert-20261213T223908161257Z",
-  "mode": "device_alert",
-  "run_id": "dfffde87-e957-4827-ad2f-d9344855902f"
+  "relative_run_dir": "runs/device_mqtt/alert-recovery-20261220T174942604448Z",
+  "mode": "device_alert-recovery",
+  "run_id": "d6b23412-8011-4b4b-bda0-af0b94357078"
 }

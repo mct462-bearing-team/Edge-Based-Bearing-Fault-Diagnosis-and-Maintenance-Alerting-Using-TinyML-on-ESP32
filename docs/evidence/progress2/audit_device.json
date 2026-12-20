@@ -6,7 +6,10 @@
     "genuine_20_window_parity_and_timer_capture": "PASS",
     "full_236_window_device_validation": "PASS",
     "real_packet_faults_LWT_and_recovery": "PASS",
-    "real_healthy_to_fault_alert_experiment": "PASS"
+    "real_healthy_to_fault_alert_experiment": "PASS",
+    "external_AP_outage_and_same_run_resume": "PASS",
+    "observed_alert_activation_and_clear_without_reset": "PASS",
+    "capture_manifest_and_hardware_photo_integrity": "PASS"
   },
   "failures": [],
   "board_id": "esp32-e08cfe5df634",
@@ -14,7 +17,25 @@
   "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
   "contract_approval": "REQUESTER_ACCEPTED_V2_FOR_PROGRESS2",
   "source_rate_acceptance": "REQUESTER_ACCEPTED_PREPROCESSING_ASSUMPTION_48K_TO_12K",
-  "physical_board_photo": "PENDING",
+  "physical_board_photo": "TEAM_SUPPLIED_BENCH_PHOTO_VERIFIED_BY_HASH",
+  "historical_run_sources": {
+    "f8f59309-7af0-4909-966c-464d9a04ec58": [
+      "pc/replay.py",
+      "pc/schedule.py"
+    ],
+    "c1b33a0c-9307-4320-9cd6-376850612556": [
+      "pc/replay.py",
+      "pc/schedule.py"
+    ],
+    "dfffde87-e957-4827-ad2f-d9344855902f": [
+      "pc/replay.py",
+      "pc/schedule.py"
+    ],
+    "9411b537-2451-41ad-9346-ba1731521e8d": [
+      "pc/schedule.py"
+    ],
+    "d6b23412-8011-4b4b-bda0-af0b94357078": []
+  },
   "project_gate_signed": false,
   "final_waveform_reads": 0,
   "requester_acceptance": "docs/decisions/PROGRESS2_REQUESTER_ACCEPTANCE.json",
