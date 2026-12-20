@@ -1,0 +1,220 @@
+[
+  {
+    "id": "S01",
+    "title": "Serial: original UART identity and run boundaries",
+    "page": "capture_pages/S01.html",
+    "page_sha256": "8eaea808e1fab447b7e9ca0efa014481eff38db8bc2e03ba575303ba9e05bf9f",
+    "sources": [
+      {
+        "path": "runs/device/20261213T222755Z/serial.log",
+        "sha256": "f0ba267bf496d37839fabf0ffadedc4097a22b8adf868bdaf8b2d44be3e22c70"
+      },
+      {
+        "path": "runs/device/20261213T222755Z/device_export.json",
+        "sha256": "34c843af9895a7501fe2ba0f04b91c95c437eb58ae5b48be88aead4d6ea33186"
+      }
+    ],
+    "run_id": null,
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S03",
+    "title": "Preparation and final-data seal",
+    "page": "capture_pages/S03.html",
+    "page_sha256": "855d3a122d3320156d7463b8c567e0acc4f4ca2ca36d6e5ac7808f71fc08b4a5",
+    "sources": [
+      {
+        "path": "docs/evidence/progress2/preparation_summary.json",
+        "sha256": "4afbcdc3e160b1346096097ab890e7bbcacb337dcab42f9ec898c9972fa5c143"
+      },
+      {
+        "path": "docs/decisions/PROGRESS2_REQUESTER_ACCEPTANCE.json",
+        "sha256": "9bca9bb60836e95febc844030465689f258471cc5d4668a1f37ce34bbfcf0fed"
+      },
+      {
+        "path": "docs/evidence/progress2/audit_pc.json",
+        "sha256": "c84daecc7d7e0096a0262e7391240f1e596ec0ac17b2818b3f9becf97f6513f4"
+      },
+      {
+        "path": "docs/evidence/progress2/audit_device.json",
+        "sha256": "7910bb2666215f91628d4448270dc578a15a72f7686d41adf22336e52a7d1b27"
+      }
+    ],
+    "run_id": null,
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S04",
+    "title": "Measured PC / ESP32 feature parity",
+    "page": "capture_pages/S04.html",
+    "page_sha256": "3f1212c768b85246d2041342d3b21a21cb7b7bc716b0cc6b80902ec5efa1d95f",
+    "sources": [
+      {
+        "path": "docs/evidence/progress2/esp32_parity_summary.json",
+        "sha256": "1582abe20f428382fec237dcf664199caeda2cf5eda94df39d2f38b716d77199"
+      },
+      {
+        "path": "docs/evidence/progress2/esp32_parity.csv",
+        "sha256": "e99650133cbe62c63912f95b05d903a2b5d80ade347f448e274c6a15a74da526"
+      },
+      {
+        "path": "runs/device/20261213T222755Z/device_export.json",
+        "sha256": "34c843af9895a7501fe2ba0f04b91c95c437eb58ae5b48be88aead4d6ea33186"
+      }
+    ],
+    "run_id": null,
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S04b",
+    "title": "Twenty genuine neutral-window measurements",
+    "page": "capture_pages/S04b.html",
+    "page_sha256": "cb75ff9de7ba7be96a34a5549bfba53feba6d389f89f6f93134dff743f0d04c4",
+    "sources": [
+      {
+        "path": "runs/device/20261213T222755Z/device_export.json",
+        "sha256": "34c843af9895a7501fe2ba0f04b91c95c437eb58ae5b48be88aead4d6ea33186"
+      }
+    ],
+    "run_id": null,
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S05",
+    "title": "Ten observed neutral MQTT input messages",
+    "page": "capture_pages/S05.html",
+    "page_sha256": "378bfff148407023ac1be7fd0c6c478f9458630d42099850068ced796379889b",
+    "sources": [
+      {
+        "path": "runs/device_mqtt/clean-20261213T223420301525Z/mqtt_capture.jsonl",
+        "sha256": "9b06147c1461c334754bddc621eb9c0b49cf36db1b38ecf32a6bcee18c546261"
+      }
+    ],
+    "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S07",
+    "title": "Actual device counters and stage timing",
+    "page": "capture_pages/S07.html",
+    "page_sha256": "1a8fea6166810104f0a47f94e9000638ab9ac8f7dc75ab7ff5ec31747af685bf",
+    "sources": [
+      {
+        "path": "docs/evidence/progress2/device_clean_summary.json",
+        "sha256": "f7816122b418cf2e4457736352e35808b7c9bb175b610f991ec132c48bb7f9ee"
+      },
+      {
+        "path": "runs/device_mqtt/clean-20261213T223420301525Z/outcomes.json",
+        "sha256": "ed3dfdf6dfe6e405007fd74280d4dc8a1e2b492fd4c60179dfa15e6b826faa38"
+      }
+    ],
+    "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S08",
+    "title": "UART-commanded Wi-Fi outage: LWT and reconnect",
+    "page": "capture_pages/S08.html",
+    "page_sha256": "63729b6594b560d53f7160f96a38c4cf0fe9c98dbc4e193183bca2ccadf981cb",
+    "sources": [
+      {
+        "path": "docs/evidence/progress2/device_faults_summary.json",
+        "sha256": "a7ec08e7dc2351ce264b6b1351eb65ac12d318e6265da19c66e39abdbe8f616d"
+      },
+      {
+        "path": "runs/device_mqtt/faults-20261213T223823440596Z/mqtt_capture.jsonl",
+        "sha256": "e270a9c6567ff995ba24c8be16fc223c67c693d4b825b291e728748b096d2a0b"
+      }
+    ],
+    "run_id": "c1b33a0c-9307-4320-9cd6-376850612556",
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S09",
+    "title": "Maintenance alert: measured transition",
+    "page": "capture_pages/S09.html",
+    "page_sha256": "d9edee58884c4f775c57aef455daffd49ef739fb9d33cbff761cb7c39f18c6e4",
+    "sources": [
+      {
+        "path": "docs/evidence/progress2/device_alert_summary.json",
+        "sha256": "d395e99655bf9e16c8358d41a25fef638f0ea483ca347d8fb937756743acc968"
+      },
+      {
+        "path": "docs/evidence/progress2/device_alert_timeline.png",
+        "sha256": "fe05cfa17005423f8fbce726c9ce82447ab404ba1c9ac4f634336bcb73f6911a"
+      }
+    ],
+    "run_id": "dfffde87-e957-4827-ad2f-d9344855902f",
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S10",
+    "title": "Full device validation: coverage and confusion matrix",
+    "page": "capture_pages/S10.html",
+    "page_sha256": "b6448049c34679bd1ad8399f946e46fefe49a55cdb6815c78702cce6eed54670",
+    "sources": [
+      {
+        "path": "docs/evidence/progress2/device_clean_summary.json",
+        "sha256": "f7816122b418cf2e4457736352e35808b7c9bb175b610f991ec132c48bb7f9ee"
+      }
+    ],
+    "run_id": "348d4f68-45c2-433e-8eb8-a15b1e5a8f5c",
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  },
+  {
+    "id": "S11",
+    "title": "Successful build, memory size and verified flash",
+    "page": "capture_pages/S11.html",
+    "page_sha256": "8e2090dcf33b7687b1933820eaa69b6026da8833fda0ebf657554cd077b8ca4a",
+    "sources": [
+      {
+        "path": "runs/device_build/build.log",
+        "sha256": "49cc5a38e28c841727f9ba5d808e3bb0ef1a7d7a0da68050c17acd7b6680d08a"
+      },
+      {
+        "path": "runs/device_build/size.log",
+        "sha256": "df3e5f89c010392ecdbd02032a0e544e062b33ea22490cbf715df1691a5b6e5f"
+      },
+      {
+        "path": "runs/device_build/flash.log",
+        "sha256": "0742d3106494c597f7d82c0a35e8e4a92853cabce541d90025b3a6ebb6fe3f97"
+      },
+      {
+        "path": "docs/evidence/progress2/firmware_build.json",
+        "sha256": "c28a4aee49c84a126705904c854b265bccc99ff9cded600bf0e8be5bcff6dcd5"
+      }
+    ],
+    "run_id": null,
+    "board_id": "esp32-e08cfe5df634",
+    "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+    "evidence_type": "actual archived log/measurement browser view; not original live terminal screenshot"
+  }
+]

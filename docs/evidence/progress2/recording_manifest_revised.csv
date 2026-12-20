@@ -1,0 +1,17 @@
+File ID,Class,HP,RPM approx,Fault in.,Location,Source Hz,Split,Windows
+97,Healthy,0,1797,0,Healthy,48000*,train,29
+105,Inner race,0,1797,0.007,Inner,12000,train,59
+130,Outer race,0,1797,0.007,Outer 6:00,12000,train,59
+118,Ball,0,1797,0.007,Ball,12000,train,59
+98,Healthy,1,1772,0,Healthy,48000*,train,59
+106,Inner race,1,1772,0.007,Inner,12000,train,59
+131,Outer race,1,1772,0.007,Outer 6:00,12000,train,59
+119,Ball,1,1772,0.007,Ball,12000,train,59
+99,Healthy,2,1750,0,Healthy,48000*,validation,59
+107,Inner race,2,1750,0.007,Inner,12000,validation,59
+132,Outer race,2,1750,0.007,Outer 6:00,12000,validation,59
+120,Ball,2,1750,0.007,Ball,12000,validation,59
+100,Healthy,3,1730,0,Healthy,48000*,final,59
+108,Inner race,3,1730,0.007,Inner,12000,final,60
+133,Outer race,3,1730,0.007,Outer 6:00,12000,final,59
+121,Ball,3,1730,0.007,Ball,12000,final,59

@@ -1,0 +1,124 @@
+{
+  "source": "PC exploratory; no 3 HP waveform read; seed 462",
+  "tables": {
+    "C1. Exploratory V1-shaped NN: leave one load out": [
+      [
+        "Held-out HP",
+        "Windows",
+        "Accuracy",
+        "Macro-F1"
+      ],
+      [
+        0,
+        206,
+        "0.9272",
+        "0.8846"
+      ],
+      [
+        1,
+        236,
+        "1.0000",
+        "1.0000"
+      ],
+      [
+        2,
+        236,
+        "1.0000",
+        "1.0000"
+      ]
+    ],
+    "C2. Logistic baseline: train 0/1 HP, evaluate 2 HP": [
+      [
+        "Model",
+        "Accuracy",
+        "Macro-F1"
+      ],
+      [
+        "Logistic regression",
+        "1.0000",
+        "1.0000"
+      ],
+      [
+        "Frozen V1 (reported)",
+        "1.0000",
+        "1.0000"
+      ]
+    ],
+    "C3. Frozen V1 on 2 HP + Gaussian noise (seed 462)": [
+      [
+        "SNR (dB)",
+        "Windows",
+        "Accuracy",
+        "Macro-F1"
+      ],
+      [
+        "Clean",
+        236,
+        "1.0000",
+        "1.0000"
+      ],
+      [
+        30,
+        236,
+        "1.0000",
+        "1.0000"
+      ],
+      [
+        20,
+        236,
+        "1.0000",
+        "1.0000"
+      ],
+      [
+        10,
+        236,
+        "0.8093",
+        "0.7769"
+      ],
+      [
+        0,
+        236,
+        "0.3475",
+        "0.2199"
+      ]
+    ],
+    "C4. Stored alert predictions: healthy then outer race; not frozen": [
+      [
+        "Rule",
+        "Delay (windows)",
+        "False-alert windows",
+        "False rate"
+      ],
+      [
+        "1-of-3",
+        1,
+        0,
+        "0.0000"
+      ],
+      [
+        "2-of-3",
+        2,
+        0,
+        "0.0000"
+      ],
+      [
+        "3-of-5",
+        3,
+        0,
+        "0.0000"
+      ],
+      [
+        "4-of-5",
+        4,
+        0,
+        "0.0000"
+      ],
+      [
+        "5-of-5",
+        5,
+        0,
+        "0.0000"
+      ]
+    ]
+  }
+}
