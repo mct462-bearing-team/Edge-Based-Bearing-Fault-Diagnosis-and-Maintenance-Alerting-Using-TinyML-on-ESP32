@@ -1,0 +1,260 @@
+{
+  "execution": "PC fixed V1, prepared 2 HP validation only",
+  "windows": 236,
+  "seeds": [
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471
+  ],
+  "standard_deviation": "sample (ddof=1)",
+  "noise_domain": "per-window additive white Gaussian noise on prepared 12 kHz raw waveform, before features",
+  "snr_definition": "10*log10(mean(signal**2)/mean(noise**2)); scaled independently per window",
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "normalization_sha256": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70",
+  "clean": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "results": {
+    "30": {
+      "per_seed": [
+        {
+          "seed": 462,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 463,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 464,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 465,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 466,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 467,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 468,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 469,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 470,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 471,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        }
+      ],
+      "accuracy_mean": 1.0,
+      "accuracy_sample_std": 0.0,
+      "macro_f1_mean": 1.0,
+      "macro_f1_sample_std": 0.0
+    },
+    "20": {
+      "per_seed": [
+        {
+          "seed": 462,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 463,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 464,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 465,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 466,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 467,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 468,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 469,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 470,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "seed": 471,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        }
+      ],
+      "accuracy_mean": 1.0,
+      "accuracy_sample_std": 0.0,
+      "macro_f1_mean": 1.0,
+      "macro_f1_sample_std": 0.0
+    },
+    "10": {
+      "per_seed": [
+        {
+          "seed": 462,
+          "accuracy": 0.809322033898305,
+          "macro_f1": 0.7768720060509287
+        },
+        {
+          "seed": 463,
+          "accuracy": 0.8008474576271186,
+          "macro_f1": 0.7632949210414
+        },
+        {
+          "seed": 464,
+          "accuracy": 0.8008474576271186,
+          "macro_f1": 0.7632949210414
+        },
+        {
+          "seed": 465,
+          "accuracy": 0.8135593220338984,
+          "macro_f1": 0.7834501167834501
+        },
+        {
+          "seed": 466,
+          "accuracy": 0.7838983050847458,
+          "macro_f1": 0.734257705555065
+        },
+        {
+          "seed": 467,
+          "accuracy": 0.8050847457627118,
+          "macro_f1": 0.7701558265582655
+        },
+        {
+          "seed": 468,
+          "accuracy": 0.788135593220339,
+          "macro_f1": 0.7448728822298818
+        },
+        {
+          "seed": 469,
+          "accuracy": 0.7966101694915254,
+          "macro_f1": 0.7562822719449225
+        },
+        {
+          "seed": 470,
+          "accuracy": 0.8050847457627118,
+          "macro_f1": 0.7701558265582655
+        },
+        {
+          "seed": 471,
+          "accuracy": 0.7923728813559322,
+          "macro_f1": 0.7491104747027684
+        }
+      ],
+      "accuracy_mean": 0.7995762711864407,
+      "accuracy_sample_std": 0.009379637127618069,
+      "macro_f1_mean": 0.7611746952466347,
+      "macro_f1_sample_std": 0.015175516795256245
+    },
+    "0": {
+      "per_seed": [
+        {
+          "seed": 462,
+          "accuracy": 0.3474576271186441,
+          "macro_f1": 0.21987992444684296
+        },
+        {
+          "seed": 463,
+          "accuracy": 0.3432203389830508,
+          "macro_f1": 0.21618467782851347
+        },
+        {
+          "seed": 464,
+          "accuracy": 0.3644067796610169,
+          "macro_f1": 0.2397979183563125
+        },
+        {
+          "seed": 465,
+          "accuracy": 0.3559322033898305,
+          "macro_f1": 0.22723286562331355
+        },
+        {
+          "seed": 466,
+          "accuracy": 0.3432203389830508,
+          "macro_f1": 0.21618467782851347
+        },
+        {
+          "seed": 467,
+          "accuracy": 0.3305084745762712,
+          "macro_f1": 0.20491273432449902
+        },
+        {
+          "seed": 468,
+          "accuracy": 0.3347457627118644,
+          "macro_f1": 0.20864045864045866
+        },
+        {
+          "seed": 469,
+          "accuracy": 0.3601694915254237,
+          "macro_f1": 0.23099949264332825
+        },
+        {
+          "seed": 470,
+          "accuracy": 0.3347457627118644,
+          "macro_f1": 0.20864045864045866
+        },
+        {
+          "seed": 471,
+          "accuracy": 0.3389830508474576,
+          "macro_f1": 0.21243153131698023
+        }
+      ],
+      "accuracy_mean": 0.3453389830508474,
+      "accuracy_sample_std": 0.011518013015748646,
+      "macro_f1_mean": 0.21849047396492205,
+      "macro_f1_sample_std": 0.011128479553346095
+    }
+  },
+  "final_waveform_reads": 0
+}
