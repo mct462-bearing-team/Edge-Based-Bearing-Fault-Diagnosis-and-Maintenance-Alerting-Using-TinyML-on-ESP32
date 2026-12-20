@@ -1,0 +1,74 @@
+{
+  "decision_id": "P2-ACCEPT-20261214",
+  "status": "REQUESTER_ACCEPTED_FOR_PROGRESS2",
+  "recorded_utc": "2026-12-13T22:56:58.562035+00:00",
+  "approver": "Requesting user (Michael Hany Shawky / Member A)",
+  "authorization_basis": "Explicit user instruction in this conversation: finish Progress 2 items 2, 3, 4, 5 and approve all outstanding items.",
+  "scope": "Progress 2 items 2-5; no G6/final-test authorization",
+  "source_rate": {
+    "disposition": "APPROVED_PREPROCESSING_ASSUMPTION",
+    "healthy_source_hz": 48000,
+    "prepared_hz": 12000,
+    "healthy_resampling": "FIR resample_poly 1:4, Kaiser beta=5",
+    "fault_working_hz": 12000,
+    "independent_clock_confirmation": false,
+    "confirmed_fs_hz_remains_empty": true,
+    "original_manifest_and_historical_diagnostics_preserved": true
+  },
+  "protocol": {
+    "version": 2,
+    "packet_bytes": 8256,
+    "raw_samples": 2048,
+    "scale": 1.0,
+    "crc": "CRC-32/ISO-HDLC, exclude bytes 56-59",
+    "control": [
+      "START",
+      "SKIP",
+      "END"
+    ],
+    "class_map": [
+      "Healthy",
+      "Inner race",
+      "Outer race",
+      "Ball"
+    ],
+    "parity_tolerance": "abs(device-PC)<=max(1e-5,0.01*abs(PC))",
+    "alert": "3 of last 5 faulty; clear after 5 consecutive healthy"
+  },
+  "approval_scope": {
+    "requester_approval": true,
+    "separate_A_B_C_unanimity_workflow": "WAIVED_FOR_LOCAL_PROGRESS2_ACCEPTANCE_BY_EXPLICIT_REQUESTER_INSTRUCTION",
+    "signatures_actually_recorded": [
+      "Requesting user / A"
+    ],
+    "B_signature_recorded": false,
+    "C_signature_recorded": false,
+    "instructor_approval_recorded": false,
+    "formal_G0_signature_claim": false,
+    "G6_freeze_waived": false,
+    "final_3HP_access_authorized": false
+  },
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "firmware_elf_sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c",
+  "reviewed_artifact_hashes": {
+    "ml/feature_reference.py": "4dbbe6c5333994b9c5a176dbe54749c2992abe199ce63f298d7f0d2f23fc402a",
+    "pc/protocol.py": "54fe338ec51ec448ac23ffc1fd72c5c55902cc8b181e06db78ade8036cade896",
+    "firmware/main/features.cpp": "5f1340a3b6a6bec19be1b64907b36380eb0154289925086327394f0352485431",
+    "firmware/main/protocol.cpp": "3453a5bed580f103d0d257ebb364ea06c9fad842742da5c08d925e1db8b7f0b4",
+    "firmware/main/model_runner.cpp": "dd9de1c453939946697538beaf524883cc2a3b6eb8925cac2ca37f5df752e4c3",
+    "models/V1/model.tflite": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+    "models/common/normalization_v1.json": "6c2047911a4e498c5faf7965718538fe483241c08609afebaa84527927abec70"
+  },
+  "evidence_review": {
+    "device_audit_passed": true,
+    "clean_windows": 236,
+    "parity_windows": 20,
+    "fault_windows": 20,
+    "alert_windows": 118
+  },
+  "source_review": {
+    "normal_page": "https://engineering.case.edu/bearingdatacenter/normal-baseline-data",
+    "data_page": "https://engineering.case.edu/bearingdatacenter/download-data-file",
+    "finding": "The official normal page lists load/speed/download records, without an explicit healthy Fs field. The general data page mentions both 12k and 48k DE acquisition. This approval accepts the preprocessing assumption; it does not invent per-recording clock proof."
+  }
+}

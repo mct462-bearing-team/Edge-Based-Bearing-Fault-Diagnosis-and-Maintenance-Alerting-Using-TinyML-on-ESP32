@@ -9,8 +9,10 @@ import csv
 import hashlib
 import json
 import shutil
+from io import BytesIO
 from pathlib import Path
 import fitz
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 E = ROOT / 'docs/evidence/progress2'
@@ -80,7 +82,79 @@ def new_page(d,title):
     return p
 
 
-def build(output,baseline_only=False):
+def evidence_image(p,name,rect):
+    """Use the original team-supplied capture; WebP is decoded only for PDF embedding."""
+    path=E/'screenshots/20261220'/name
+    if not path.is_file():raise FileNotFoundError(path)
+    stream=BytesIO()
+    with Image.open(path) as im:im.convert('RGB').save(stream,format='PNG')
+    p.insert_image(fitz.Rect(rect),stream=stream.getvalue(),keep_proportion=True)
+
+
+def evidence_appendix(d):
+    clean=json.loads((E/'device_clean_summary.json').read_text(encoding='utf-8'))
+    outage=json.loads((E/'device_physical-outage_summary.json').read_text(encoding='utf-8'))
+    recovery=json.loads((E/'device_alert-recovery_summary.json').read_text(encoding='utf-8'))
+    a=outage['external_outage_test'];r=recovery['alert_recovery_test']
+    if not (clean['matches_pc_baseline'] and a['all_windows_ok'] and r['passed']):raise ValueError('Required measured tests did not pass')
+    start=len(d)+1
+    p=new_page(d,'Appendix H. Live validation follow-up')
+    box(p,115,'20 December 2026 | Real ESP32, same V1 model and firmware as the earlier experiments. This follow-up independently repeats clean validation and extends the original UART-commanded outage and one-way alert tests. All source windows are from 2 HP validation; no final waveforms were opened.',174,10)
+    box(p,182,'Table H1. Follow-up device experiments (unique successful windows)',201,10,bold=True)
+    row_table(p,205,['Experiment','OK / missing / rejected','Accuracy','Result'],[
+        ['Clean (four classes)','236 / 0 / 0','100%','59 per class'],['External AP toggle','40 / 0 / 0','100%','6 + 34; same run'],['Alert recovery','60 / 0 / 0','100%','CLEAR - ACTIVE - CLEAR']],[153,135,70,127],8.6,25)
+    box(p,316,'Table H2. Repeat clean timing, n = 236; medians / p95',334,10,bold=True)
+    row_table(p,337,['Metric','Median','p95'],[
+        ['Feature extraction (ms)',f"{clean['feature_time_us']['median']/1000:.3f}",f"{clean['feature_time_us']['p95']/1000:.3f}"],
+        ['Inference (ms)',f"{clean['inference_time_us']['median']/1000:.3f}",f"{clean['inference_time_us']['p95']/1000:.3f}"],
+        ['PC send to result (ms)',f"{clean['end_to_end_ms']['median']:.0f}",f"{clean['end_to_end_ms']['p95']:.0f}"]],[245,120,120],9,23)
+    box(p,438,f"Requested: 5 windows/s; achieved: {clean['achieved_windows_per_second']:.3f} windows/s over {clean['elapsed_s']:.1f} s (includes run overhead). Dashboard collector rate: 1.12 windows/s. No continuous acquisition claim. Full four-class macro-F1 = 1.0; clean confusion matrix matches the PC baseline.",492,10)
+    evidence_image(p,'S12_clean_online.webp',(55,505,540,711))
+    box(p,719,'Figure H1. Live dashboard during the clean repeat (16 accepted windows, Online).',747,9.5,bold=True)
+    box(p,751,'Run '+clean['run_id']+' | board '+clean['board_id'],778,8)
+
+    p=new_page(d,'H.1 Clean validation: completed')
+    box(p,115,'All 236 expected windows were accepted once. This is a prediction-only dashboard; the private evaluator independently checks the true labels. The 100% score displayed for one prediction is not calibrated probability of correctness.',164,10)
+    evidence_image(p,'S16_clean_completed.webp',(55,177,540,394))
+    box(p,400,'Figure H2. Completed clean validation, 236 accepted, zero rejected or duplicate.',426,9.6,bold=True)
+    evidence_image(p,'S17_clean_distribution.webp',(55,437,540,641))
+    box(p,647,'Figure H3. All four classes appear exactly 59 times (25% each).',673,9.6,bold=True)
+    box(p,683,'The dashboard shows feature and inference times from device messages. End-to-end latency is available only to the private PC evaluator, which pairs send and receive timestamps. The full four-class result is specific to these correlated validation windows and one recording per class.',758,10)
+
+    p=new_page(d,'H.2 Actual Wi-Fi outage and recovery')
+    box(p,115,'Unlike the historical UART-commanded fault run (Section 10), the operator disabled and re-enabled a dedicated 2.4 GHz Windows Mobile Hotspot while the ESP32 stayed USB-powered. The PC MQTT client used loopback, so the broker and dashboard stayed available independently of the hotspot.',181,10)
+    evidence_image(p,'S20_outage_offline.webp',(55,190,540,396))
+    box(p,401,'Figure H4. Actual Offline state; six unique predictions retained.',424,9.5,bold=True)
+    evidence_image(p,'S21_outage_reconnected.webp',(55,435,540,640))
+    box(p,646,'Figure H5. Actual Online state after reconnection; same run, count advancing.',670,9.5,bold=True)
+    box(p,682,f"New broker offline/LWT event and subsequent online event matched the same device/model; replay resumed at seq {a['resume_seq']}. Prompt to offline observation: {a['prompt_to_offline_s']:.2f} s; offline to online observation: {a['offline_to_online_observed_s']:.2f} s, including the operator's restoration time. The replay paused during the outage; no buffered in-flight or continuous acquisition claim.",763,10)
+
+    p=new_page(d,'H.3 Outage completion and alert test')
+    evidence_image(p,'S22_outage_completed.webp',(55,119,540,323))
+    box(p,329,'Figure H6. Completed external-outage run: 40/40 accepted, no gaps or duplicates.',353,9.5,bold=True)
+    box(p,364,'Run '+outage['run_id']+'; six successful windows before and 34 after the outage. The schedule exercised a single bearing class, so fixed four-class macro-F1 = 0.25; this is NOT a balanced classifier benchmark.',414,10)
+    box(p,427,'Maintenance alert recovery: three controlled phases',452,13,bold=True)
+    box(p,459,'A new 60-window schedule uses distinct validation windows: 20 healthy, 20 outer-race fault, 20 healthy. No private recording boundary resets are inserted. The alert is computed on the PC collector from the real ESP32 predictions, not on fabricated labels.',513,10)
+    evidence_image(p,'S23_recovery_healthy.webp',(55,524,540,745))
+    box(p,749,'Figure H7. First phase: Healthy, CLEAR, same recovery run.',775,9.5,bold=True)
+
+    p=new_page(d,'H.4 Maintenance alert recovery')
+    evidence_image(p,'S24_recovery_active.webp',(55,115,540,345))
+    box(p,352,'Figure H8. Fault phase: Outer race, ACTIVE after three faulty predictions.',376,9.5,bold=True)
+    evidence_image(p,'S25_recovery_clear.webp',(55,386,540,635))
+    box(p,642,'Figure H9. Return to Healthy; alert cleared after the fifth healthy result.',665,9.5,bold=True)
+    box(p,678,f"Actual collector history (not just the reconstructed dashboard strip): activated at seq {r['trigger_seq']} ({r['trigger_seconds_actual']:.3f} s from first fault send) and cleared at seq {r['clear_seq']} ({r['clear_seconds_actual']:.3f} s from first recovery healthy send). Initial false alerts = 0; reset boundaries = 0; accepted = 60/60. Fixed four-class macro-F1 = 0.50 because two classes are absent; all predictions are correct.",763,10)
+
+    p=new_page(d,'H.5 Recovery completion and hardware')
+    evidence_image(p,'S26_recovery_completed.webp',(55,118,540,359))
+    box(p,365,'Figure H10. Completed recovery run: 40 Healthy, 20 Outer race, final CLEAR.',391,9.5,bold=True)
+    box(p,398,'Run '+recovery['run_id']+' | Model '+recovery['model_sha256'][:8]+' | 60/60 OK.',432,9)
+    evidence_image(p,'S02_physical_setup.webp',(75,440,520,737))
+    box(p,744,'Figure H11. Team-supplied physical bench photograph: ESP32 powered by USB, completed dashboard visible. This is replay-based validation, not a live accelerometer measurement.',777,9.1,bold=True)
+    return start
+
+
+def build_historical(output,baseline_only=False):
     if hashlib.sha256(BASE.read_bytes()).hexdigest()!=BASE_SHA:
         raise ValueError('Immutable submitted report baseline has changed')
     output.parent.mkdir(parents=True,exist_ok=True)
@@ -94,11 +168,11 @@ def build(output,baseline_only=False):
     logo(p,logos/'ainshams_foe.png',(68,74,240,154))
     logo(p,logos/'uel.png',(355,74,527,154))
     box(p,184,'Ain Shams University | Faculty of Engineering\nUniversity of East London',240,14,bold=True,align=1)
-    box(p,250,'Department of Mechatronics Engineering\nMCT 462 - Selected Topics in Industrial Mechatronics\nFall 2026 | Instructor: [confirm name]',325,12,align=1)
+    box(p,250,'Department of Mechatronics Engineering\nMCT 462 - Selected Topics in Industrial Mechatronics\nFall 2026',325,12,align=1)
     box(p,337,'Progress 2 Technical Report',385,24,bold=True,align=1)
     box(p,391,'TinyML Bearing Fault Diagnosis and Maintenance Alerting on ESP32',444,14,bold=True,align=1)
     box(p,455,'Submitted by\nMichael Hany Shawky  |  23P0409\nYoussef Gerges Ayad  |  23P0413\nPaula Adel Harby  |  23P0405',565,13,align=1)
-    box(p,590,'Original report: 14 December 2026\nRevision prepared: 20 December 2026\nSubmission date: [confirm]',655,10,align=1)
+    box(p,590,'Original report: 14 December 2026\nRevision and follow-up bench measurements: 20 December 2026',655,10,align=1)
     box(p,680,'V1 FP32 model | Physical ESP32 edge node | Team decision P2-ACCEPT-20261214',725,10,align=1)
 
     p=d[1];clear(p,53,74,542,760)
@@ -111,15 +185,15 @@ def build(output,baseline_only=False):
         ['Paula Adel Harby / 23P0405','B - Firmware','firmware/main/features.cpp; model_runner.cpp; protocol.cpp; device evidence']
     ],[167,85,233],8,45)
     box(p,378,'Executive summary',410,20,bold=True)
-    box(p,416,'A PC replays raw CWRU drive-end vibration windows over MQTT. One ESP32 computes 17 features and classifies each window; labels are retained only by the private PC evaluator. The achieved 1.018 windows/s is not continuous acquisition. Final 3 HP data remain sealed.',484,10)
+    box(p,416,'A PC replays raw CWRU drive-end vibration windows over MQTT. One physical ESP32 computes 17 features and classifies each window; labels stay with the private PC evaluator. The 20 December follow-up verifies live classification, external Wi-Fi outage recovery and alert clearance. Achieved 1.097 windows/s is not continuous acquisition; 3 HP remains sealed.',484,10)
     row_table(p,492,['Measured key result','Value'],[
         ['[ESP32] 2 HP validation (OK / rejected / missing)','236 / 0 / 0; accuracy 1.0, macro-F1 1.0'],
         ['[ESP32] Feature / class parity','17/17 features pass; 20/20 classes agree'],
-        ['Feature time (median / p95)','55.544 / 62.031 ms'],
-        ['Inference time (median / p95)','1.180 / 1.945 ms'],
+        ['Repeat clean feature time (median / p95)','55.344 / 60.669 ms'],
+        ['Repeat clean inference time (median / p95)','1.177 / 2.853 ms'],
         ['V1 raw / gzip model','6,788 / 5,350 bytes'],
-        ['Alert delay','3 windows; 2.844 s observed; 0.51 s signal time'],
-        ['Fault run','17 OK / 2 rejected / 1 missing; alert false transitions = 0']
+        ['External Wi-Fi outage (20 Dec)','40/40 OK; resumed at seq 6; new LWT + online'],
+        ['Alert recovery (20 Dec)','60/60 OK; activate after 3, clear after 5']
     ],[245,240],8.5,31)
     # Existing numbering is retained; new entries appended in lists.
     p=d[4];replace_area(p,116,133,'Table 1. Team roles and delivered artifacts',8);box(p,117,'2',132,8,x=500,align=2)
@@ -163,21 +237,25 @@ def build(output,baseline_only=False):
     p=d[12];replace_area(p,195,228,'Validation was 100% at epoch 5. The selected checkpoint used 2 HP validation macro-F1 and validation loss, so these are not untouched test results. Only one recording per class is represented.',9)
     # B3
     p=d[15];box(p,610,'Compute-only capacity: 1/(0.055544 + 0.001180) = 17.63 windows/s versus 5.86 windows/s for gap-free 12 kHz; the feature+inference duty cycle at that rate is about 33%. Transport/replay stop-and-wait is the bottleneck in the measured configuration. The logged end-to-end results show a shorter ~200-500 ms cluster and a larger ~1.1-1.3 s cluster; the logs do not isolate the root cause. This is not a real-time claim. A pipelined-replay test is pending.',753,10)
+    box(p,680,'Historical 13 December run retained above. The independent 20 December repeat is tabulated in Appendix H, with updated device timings and measured throughput.',743,9.4,bold=True)
     # B2/B12
     p=d[16];replace_area(p,352,396,'Diagnostic app includes runtime, Wi-Fi/MQTT, buffers and raw-window assets. These explain reduced heap versus Progress 1 (303,320 B); production build size is TODO. DRAM 90.81% and alert heap low-water 19,832 B are memory risks.',9.5)
     box(p,696,'The clean run repeated seq 147 after the 2 s result timeout (first result at 2.422 s). Fault run seq 4 was intentionally duplicated; seq 11 retried at 2.000 s and returned at 2.641 s. The host fault run recorded one duplicate. Duplicate events were not scored twice. The outage was UART-commanded, not a disconnected access point.',771,9.5)
     # B13: keep limitations and decisions, replace exact internal language.
-    p=d[20]; replace_area(p,111,284,'- Healthy sampling rate is assumed; independent clock proof is absent.\n- Validation has one 2 HP recording per class; 0.007-inch faults, outer race at 6 o\'clock; correlated windows; no industrial generalization.\n- 1.018 windows/s achieved at 5 requested; no continuous 12 kHz acquisition.\n- Static DRAM 90.81%; alert low-water heap 19.8 kB.\n- MQTT authenticated, not TLS encrypted; dashboard has no authentication (loopback only).\n- One board, one network, replayed data; no real sensor.\n- Board/module photo and B/C/instructor signatures remain outstanding.',9.5)
+    p=d[20]; replace_area(p,111,284,'- Healthy sampling rate is assumed; independent clock proof is absent.\n- Validation has one 2 HP recording per class; 0.007-inch faults, outer race at 6 o\'clock; correlated windows; no industrial generalization.\n- Repeat achieved 1.097 windows/s at 5 requested; no continuous 12 kHz acquisition.\n- Static DRAM 90.81%; outage low-water heap 19,476 B.\n- MQTT authenticated, not TLS encrypted; dashboard has no authentication (loopback only).\n- One board, replayed data; no live sensor. External outage paused replay before resuming.\n- Bench photo captured; close-up module markings and B/C/instructor signatures not independently verified.',9.5)
     replace_area(p,389,405,'Authority                     Team decision P2-ACCEPT-20261214 (14 December 2026)',9)
     replace_area(p,447,462,'Protocol and replay         Working v2 with START / SKIP / END',8)
     replace_area(p,526,590,'P2-ACCEPT-20261214 records a working policy, not a signed G0, G6 or institutional gate. B/C/instructor approval remains outstanding. CWRU official pages [4], [5] do not uniquely establish the clock of each healthy recording.',10)
+    replace_area(p,638,769,'V1 and the 17-feature chain run on the physical ESP32 and match the PC reference on the tested windows. The 20 December follow-up completed 236/236 clean windows, 40/40 through an external AP interruption and 60/60 alert-recovery windows with no resets (Appendix H).\n\n- Collect B, C and instructor reviews; retain the actual bench photo.\n- Profile and improve replay rate toward continuous operation.\n- Obtain independent healthy-clock evidence.\n- Build and measure V2-V5; freeze at G6 with all three members before a 3 HP final test.',9.6)
     # B9 References. Preserve original sources and augment verified publications.
     p=d[21];clear(p,53,352,542,760)
+    replace_area(p,310,345,'The audits require original local inputs and device runs. Reproduce the follow-up with run_device_validation.py --mode physical-outage or --mode alert-recovery (Appendix H). No new ZIP is required for this report revision.',9)
     box(p,355,'16. References',386,20,bold=True)
     box(p,393,'Table 18. Sources (IEEE-style reference list)',411,10,bold=True)
     box(p,419,'[1] MCT 462 Progress 2 assignment, D1-D8, course material.\n[2] MCT462 Progress 1 Technical Report, supplied, secs. 2, 4, 6, 8.\n[3] Project repository: source, contracts, models and sanitized evidence.\n[4] Case Western Reserve University, Bearing Data Center, Normal Baseline Data, https://engineering.case.edu/bearingdatacenter/normal-baseline-data.\n[5] Case Western Reserve University, Bearing Data Center, Download a Data File, https://engineering.case.edu/bearingdatacenter/download-data-file.\n[6] W. A. Smith and R. B. Randall, "Rolling element bearing diagnostics using the Case Western Reserve University data: A benchmark study," Mechanical Systems and Signal Processing, vols. 64-65, pp. 100-131, Dec. 2015, doi: 10.1016/j.ymssp.2015.04.021.\n[7] R. David et al., "TensorFlow Lite Micro: Embedded Machine Learning for TinyML Systems," Proc. MLSys, 2021.\n[8] OASIS, MQTT Version 3.1.1, OASIS Standard, Oct. 2014.\n[9] Espressif Systems, ESP-IDF Programming Guide, https://docs.espressif.com/projects/esp-idf/ [verify exact version URL].\n[10] TensorFlow, TensorFlow Lite for Microcontrollers, https://www.tensorflow.org/lite/microcontrollers [verify current URL].\n[11] Case Western Reserve University, 12k Drive End Bearing Fault Data, https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data.',760,9.1)
     # B1, caption and historical image integrity: screenshot replaced only if newly archived.
     p=d[31];box(p,718,'Historical screenshot retained verbatim; its title is superseded by this corrected caption. The outage was UART-commanded, not an unplugged access point.',763,9);replace_area(p,74,91,'Figure D7. S08 archived view: UART-commanded Wi-Fi outage: LWT and reconnect',9.5,bold=True)
+    replace_area(d[25],112,157,'These screenshots reconstruct saved UART, build, flash and MQTT logs and evaluator output. They are archived views, not new measurements. The genuine S02 bench photograph and new live captures from 20 December appear in Appendix H.',9.5)
     p=d[3];replace_area(p,415,432,'Figure D7. S08 archived view: UART-commanded Wi-Fi outage: LWT and reconnect',8);box(p,416,'32',432,8,x=500,align=2)
     p=d[18];replace_area(p,670,733,'Historical device capture during the clean run (run 348d4f68-45c2-433e-8eb8-a15b1e5a8f5c). Healthy = 0 and alert ACTIVE reflect the replay order by class, not a shuffled sample or live sensor acquisition. Predictions only.',9.5)
     # Optional new, explicitly archived dashboard captures and chart regenerations.
@@ -216,6 +294,12 @@ def build(output,baseline_only=False):
     box(d[4],563,'Table F1. Recording manifest',579,8.8);box(d[4],563,'37',579,8.8,x=500,align=2)
     if extra.exists():
         box(d[4],583,'Tables G1-G4. Additional PC experiments',599,8.8);box(d[4],583,'38',599,8.8,x=500,align=2)
+    if (E/'screenshots/20261220_manifest.json').is_file():
+        h=evidence_appendix(d)
+        box(d[2],770,'Appendix H. Live validation follow-up',789,8.8);box(d[2],770,str(h),789,8.8,x=500,align=2)
+        for i,(label,page) in enumerate([('H1. Live clean validation',h),('H2-H3. Completed clean validation and class distribution',h+1),('H4-H5. External AP interruption and reconnect',h+2),('H6-H7. Outage completion and initial alert recovery',h+3),('H8-H9. Alert activation and clearance',h+4),('H10-H11. Completed recovery and physical hardware',h+5)]):
+            y=505+i*22;box(d[3],y,'Figures '+label,y+18,8.8);box(d[3],y,str(page),y+18,8.8,x=500,align=2)
+        box(d[4],605,'Tables H1-H2. Follow-up experiments and repeat clean timing',625,8.8);box(d[4],605,str(h),625,8.8,x=500,align=2)
     # Fix header logos while retaining original footer and every unaffected page.
     for p in list(d)[1:]:clear(p,50,15,545,69)
     for p in list(d)[1:]:
@@ -224,6 +308,13 @@ def build(output,baseline_only=False):
     d.save(output,garbage=4,deflate=True)
     d.close()
     print('Rebuilt',output)
+
+
+def build(output,baseline_only=False):
+    if baseline_only:
+        return build_historical(output, True)
+    from build_progress2_report_layout import build_layout
+    return build_layout(output)
 
 
 if __name__=='__main__':

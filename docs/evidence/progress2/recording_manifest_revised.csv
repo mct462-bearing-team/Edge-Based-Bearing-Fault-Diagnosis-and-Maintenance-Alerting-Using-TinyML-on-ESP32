@@ -1,4 +1,4 @@
-File ID,Class,HP,RPM approx,Fault in.,Location,Source Hz,Split,Windows
+File ID,Class,HP,RPM approx,Fault diameter (in),Fault location,Source Hz,Split,Windows
 97,Healthy,0,1797,0,Healthy,48000*,train,29
 105,Inner race,0,1797,0.007,Inner,12000,train,59
 130,Outer race,0,1797,0.007,Outer 6:00,12000,train,59

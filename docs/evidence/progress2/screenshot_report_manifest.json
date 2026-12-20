@@ -1,0 +1,86 @@
+[
+  {
+    "run_id": "f8f59309-7af0-4909-966c-464d9a04ec58",
+    "description": "Online, 16 accepted, ball fault",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S12_clean_online.webp",
+    "sha256": "34163adf58f5a33a6d6b39496e6229e94cfe5b967d5f4fb3077ed7ac2195a736"
+  },
+  {
+    "run_id": "f8f59309-7af0-4909-966c-464d9a04ec58",
+    "description": "Completed, 236 accepted",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S16_clean_completed.webp",
+    "sha256": "7f803fe1413aec1c184c54704eb5902655dd8ee30b383b076aec85089b09bfee"
+  },
+  {
+    "run_id": "f8f59309-7af0-4909-966c-464d9a04ec58",
+    "description": "59 predictions per class",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S17_clean_distribution.webp",
+    "sha256": "c6d00b386b7f516e49d84fb1b618adb379560c2f137338fa81b392f30822f317"
+  },
+  {
+    "run_id": "9411b537-2451-41ad-9346-ba1731521e8d",
+    "description": "Offline after 6 accepted",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S20_outage_offline.webp",
+    "sha256": "ab582273beee698500b160a227d25b728bdb87fe26dae1625869eec2a05004ac"
+  },
+  {
+    "run_id": "9411b537-2451-41ad-9346-ba1731521e8d",
+    "description": "Online again, 11 accepted",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S21_outage_reconnected.webp",
+    "sha256": "86daee0ef6446f7ab887e13fc3bcc6dfd2d69ba48afb0dfb591ae4a440d0e743"
+  },
+  {
+    "run_id": "9411b537-2451-41ad-9346-ba1731521e8d",
+    "description": "Completed, 40 accepted",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S22_outage_completed.webp",
+    "sha256": "47354c20412b17894927d445df580d46cb50dd319d86d64a40d5af8cae54c607"
+  },
+  {
+    "run_id": "d6b23412-8011-4b4b-bda0-af0b94357078",
+    "description": "Initial Healthy and CLEAR",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S23_recovery_healthy.webp",
+    "sha256": "7d415d39eb2819a2629952303113897207cdcfef884e4a274a26d7879add27ce"
+  },
+  {
+    "run_id": "d6b23412-8011-4b4b-bda0-af0b94357078",
+    "description": "Outer race and ACTIVE",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S24_recovery_active.webp",
+    "sha256": "f91a2044556a53b7ee0eb1801cdea66867dd5456b0b7fb16cee28803a8ed2862"
+  },
+  {
+    "run_id": "d6b23412-8011-4b4b-bda0-af0b94357078",
+    "description": "Healthy again and CLEAR",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S25_recovery_clear.webp",
+    "sha256": "b46134b5e103978bab7a3746f76b4cf76a7a0ebb9dda24f18799cd0098f50d9d"
+  },
+  {
+    "run_id": "d6b23412-8011-4b4b-bda0-af0b94357078",
+    "description": "Completed, 60 accepted and CLEAR",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S26_recovery_completed.webp",
+    "sha256": "25cca11c633de6f5375af248bcc92be7fe796bb7d9e8b59ad2d43935c4499a23"
+  },
+  {
+    "run_id": "d6b23412-8011-4b4b-bda0-af0b94357078",
+    "description": "Actual USB-connected board with red power LED and completed recovery dashboard",
+    "provenance": "team-supplied genuine capture, 2026-12-20 local time",
+    "file": "screenshots/20261220/S02_physical_setup_cropped.webp",
+    "sha256": "9d7a801bb2a2050d9dd050647010e577679cc808244b53c934409d533e6ece62",
+    "original_sha256": "33515c1769ffc5e9f02f724ee946043e3bf179b71e649fa54e0803964bd4244e",
+    "crop_pixels": [
+      205,
+      25,
+      1585,
+      985
+    ]
+  }
+]

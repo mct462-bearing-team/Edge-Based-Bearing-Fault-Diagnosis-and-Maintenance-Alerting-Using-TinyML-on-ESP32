@@ -1,0 +1,4 @@
+mode,run_id,execution,expected,ok,missing,rejected,accuracy,fixed_four_class_macro_f1,device_feature_median_us,device_inference_median_us,pc_end_to_end_median_ms,achieved_windows_per_second
+clean,f8f59309-7af0-4909-966c-464d9a04ec58,esp32,236,236,0,0,1.0,1.0,55344.0,1177.0,1108.9999999999236,1.0965574600755508
+physical-outage,9411b537-2451-41ad-9346-ba1731521e8d,esp32,40,40,0,0,1.0,0.25,55566.5,1177.0,1093.499999999949,0.48011714858425397
+alert-recovery,d6b23412-8011-4b4b-bda0-af0b94357078,esp32,60,60,0,0,1.0,0.5,55197.5,1177.0,1093.499999999949,1.0188314003837506

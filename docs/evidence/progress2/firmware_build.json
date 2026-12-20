@@ -1,0 +1,46 @@
+{
+  "execution": "esp_idf_build",
+  "flashed": false,
+  "recorded_utc": "2026-12-13T22:27:27.532087+00:00",
+  "project": "mct462_edge_v1",
+  "idf_version": null,
+  "target": "esp32",
+  "model_sha256": "db673226aecdb2c50548f3afcf4f7f3721a091e9ce71c8138f46a1fba98d2c35",
+  "artifacts": [
+    {
+      "path": "firmware/build/mct462_edge_v1.bin",
+      "bytes": 1243936,
+      "sha256": "6b13c96d3f78c5e3a84ea2677c41ea1eb3022aa0dfa95b7484b14b936087ace1"
+    },
+    {
+      "path": "firmware/build/mct462_edge_v1.elf",
+      "bytes": 15455452,
+      "sha256": "e81f2051e6547f4c4df1c083acd40722e30749c8df399dbd49eec6fcb19f112c"
+    },
+    {
+      "path": "firmware/build/bootloader/bootloader.bin",
+      "bytes": 26176,
+      "sha256": "14cf947ef1784ab97ab77b59a2cf302004301b6908424d1e012d6c80e5453574"
+    },
+    {
+      "path": "firmware/build/partition_table/partition-table.bin",
+      "bytes": 3072,
+      "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    }
+  ],
+  "source_hashes": {
+    "firmware/CMakeLists.txt": "060c13dd735631bc0bd98974cafd9a5e4b1a3b7171f3690830552257acaa6c8a",
+    "firmware/sdkconfig.defaults": "e078003a5737392025e20ffa2d01dc6c80b253751aa522f647d55d67be9c2810",
+    "firmware/partitions.csv": "0d002e6af10cf3ca7455c9bfda0d9934b4ed073ad0df01f19ef87d42617cf693",
+    "firmware/dependencies.lock": "14728119f6ee751bd789a4c4b2333699baa1335dcb02c94931bedbdcddde4530",
+    "firmware/main/CMakeLists.txt": "0545558b3e9a139f3e48bcc10aea60da3586891703c1bf400f813a748fd7c7ce",
+    "firmware/main/features.cpp": "5f1340a3b6a6bec19be1b64907b36380eb0154289925086327394f0352485431",
+    "firmware/main/features.h": "2549b15acb69f321dedc499ab51166acb141f465d5d7a4d4dac0383f101bbfe1",
+    "firmware/main/idf_component.yml": "1c7857dcf2cc7bbe8c2d034e985cfde542c61ff15e9844e8ce8c48ba16cb77c3",
+    "firmware/main/main.cpp": "e2646551a52338ff92b5fa6fc8ecc6097391fcbfa99b47f2b5dd91314bfff451",
+    "firmware/main/model_runner.cpp": "dd9de1c453939946697538beaf524883cc2a3b6eb8925cac2ca37f5df752e4c3",
+    "firmware/main/model_runner.h": "bb97f90201faa5bdc26f68c08c48eafe892644ab1a8faa8a006ece625e87cdf3",
+    "firmware/main/protocol.cpp": "3453a5bed580f103d0d257ebb364ea06c9fad842742da5c08d925e1db8b7f0b4",
+    "firmware/main/protocol.h": "d0275558f0c042671f4b34834a656248926be0bab5fbc63c1e2de42df55ce838"
+  }
+}
